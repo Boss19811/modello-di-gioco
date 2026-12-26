@@ -5,7 +5,7 @@ license: CC-BY-NC-ND-4.0
 compatibility: Tactical boards need Python 3 (standard library only) and permission to write files; cards, sessions and weeks work without them.
 metadata:
   author: Andrea Bussone
-  version: "1.6.6"
+  version: "1.6.7"
   language: en
 ---
 
@@ -99,7 +99,7 @@ When you can write files in the user's workspace, every drill, session or week a
 - **System**: 1-4-2-3-1, goalkeeper counted. Roles stay, positions change by moment.
 - **Build-up**: 2+4 with the goalkeeper as the extra player against two strikers;
   3+2 (a holding midfielder drops between the centre-backs) against three.
-- **Attack in their half**: 2-3-5 (3-2-5 against two strikers); 2-2-6 only against a deep
+- **Attack in their half**: 2-3-5 (3-2-5 against two or three strikers); 2-2-6 only against a deep
   block with the ball settled in their half and a single striker of theirs left high.
 - **Defence**: 4-4-2 medium-high block (attacking midfielder steps up next to the striker);
   4-5-1 in a low block.

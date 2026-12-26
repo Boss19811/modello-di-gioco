@@ -119,7 +119,7 @@ anticipate. The GK stays off his line.
 least three team-mates are within about 10 m of the ball. The nearest (usually the front four
 and the nearest holding midfielder) press the carrier and close his nearest options; the presser
 blocks the long switch with his body. The holding midfielder joins only if behind him there are
-still more players than their strikers. The far full-back and the other midfielder tuck in.
+still more players than their strikers: against three, never the one marking the third. The far full-back and the other midfielder tuck in.
 The aim is to win the ball in the first seconds (about 5″ is a reference, not a stopwatch).
 
 **If the counter-press fails**: the nearest midfielder delays without diving in, shows the

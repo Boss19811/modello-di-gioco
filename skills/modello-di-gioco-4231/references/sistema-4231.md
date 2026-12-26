@@ -34,9 +34,9 @@
 |---|---|---|
 | Build-up | **2+4** with the GK as extra player | Against two strikers: GK + two centre-backs make 3 v 2 |
 | Build-up v three strikers | **3+2** | One holding midfielder drops between the centre-backs, who open wide; full-backs push up, the far one tucks in next to the other midfielder |
-| Attack in their half | **2-3-5** (3-2-5 v two strikers) | Five players in the last row, one per vertical corridor (two wings, two half-spaces, centre); full-back and winger of the same flank never share a corridor |
+| Attack in their half | **2-3-5** (3-2-5 v two or three strikers) | Five players in the last row, one per vertical corridor (two wings, two half-spaces, centre); full-back and winger of the same flank never share a corridor |
 | Attack v deep block | **2-2-6** | Wingers very wide and high, full-backs in the half-spaces. Only with the ball settled in their half and only one of their strikers left high |
-| Loss of the ball | **Rest defence 2+2 / 3+2 / 4+2** | Counted on their high attackers (see `principi.md`) |
+| Loss of the ball | **Rest defence 2+2 / 3+2 / 4+2** | Counted on their high attackers, plus one (see `principi.md`). Not the 3+2 of the build-up: there the third in line is a holding midfielder, here a full-back |
 | Organised defence | **4-4-2** medium-high block | Attacking midfielder steps up next to the striker; wingers drop to the midfield line |
 | Low block | **4-5-1** | The attacking midfielder drops between the holding midfielders |
 
@@ -103,7 +103,7 @@ When a profile is missing, **change the task, not the principle**.
 | Missing / condition | Adaptation |
 |---|---|
 | GK weak with his feet | No build-up inside the box; GK as safe support; extra player from a dropping midfielder (3+2) or long ball + second ball |
-| Slow centre-backs | The line steps up only with a covered ball |
+| Slow centre-backs | The line steps up only with a covered ball; against three strikers the rest defence is 4+2 |
 | No natural full-backs | Switch to the 1-3-5-2, wingers as wing-backs (if they can run and defend 1 v 1) |
 | Winger who likes to come inside | The full-back gives width |
 | Striker who likes to come short | The attacking midfielder attacks depth |
