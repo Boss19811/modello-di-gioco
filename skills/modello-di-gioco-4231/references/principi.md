@@ -100,10 +100,17 @@ ball for the second ball and rest defence. Preferred solution: cut-back from the
 |---|---|
 | One striker | 2+2: two centre-backs + two holding midfielders |
 | Two strikers | 3+2: also one full-back, usually the far one |
-| Three strikers | 4+2: both full-backs |
+| Three strikers | Still 3+2, on three conditions; otherwise 4+2 (see below) |
 
-Rule: in the back row **one more than their strikers**, in front the two holding midfielders.
-Every player kept back is one fewer in attack: with 4+2, four players attack in their half.
+Rule: **their strikers plus one**. Against one or two strikers the back row gives it alone, with
+the two holding midfielders in front. Against three, the back row is level: one holding midfielder
+marks the third striker, so one defender stays free.
+
+**3+2 against three strikers holds only if**: all three are already marked; the nearest players
+counter-press at once; the centre-backs can match their speed. If one condition is missing, or to
+defend a lead, both full-backs stay (**4+2**). The choice has a price: with 3+2 five players attack
+in their half, with 4+2 four.
+
 A fast wide player of theirs kept level with their midfielders, ready to run, **counts as a
 striker**. Each rest defender already stands between goal and his attacker, close enough to
 anticipate. The GK stays off his line.

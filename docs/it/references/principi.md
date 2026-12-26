@@ -97,10 +97,18 @@ primo palo, secondo palo, dischetto e limite, mentre almeno quattro compagni res
 |---|---|
 | Una punta | 2+2: due centrali + due mediani |
 | Due punte | 3+2: anche un terzino, di solito il lontano |
-| Tre punte | 4+2: tutti e due i terzini |
+| Tre punte | Ancora 3+2, a tre condizioni; altrimenti 4+2 (vedi sotto) |
 
-Regola: nella fila arretrata servono **le loro punte più uno**, con i due mediani davanti.
-Ogni giocatore che resta dietro è uno in meno in attacco: con il 4+2 nella loro metà attaccano in quattro. Se un loro esterno rapido non rientra e aspetta all'altezza del centrocampo per scattare, **va contato come una punta**.
+Regola: **le loro punte più uno**. Contro una o due punte bastano i giocatori della fila arretrata,
+con i due mediani davanti. Contro tre la fila è in parità: un mediano marca la terza punta e così un
+difensore resta libero.
+
+**Il 3+2 contro tre punte regge solo se**: tutte e tre sono già marcate; i più vicini aggrediscono
+subito; i centrali tengono la loro velocità. Se una condizione manca, o per difendere un vantaggio,
+restano tutti e due i terzini (**4+2**). La scelta ha un costo: con il 3+2 nella loro metà si
+attacca in cinque, con il 4+2 in quattro.
+
+Se un loro esterno rapido non rientra e aspetta all'altezza del centrocampo per scattare, **va contato come una punta**.
 Chi è nella preventiva sta già tra la porta e il suo attaccante, abbastanza vicino da
 anticiparlo. Il portiere sta fuori dai pali.
 
