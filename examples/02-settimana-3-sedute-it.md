@@ -5,7 +5,8 @@ dal secondo prompt pronto del README. L'output è riportato così come l'ha scri
 tranne il formato delle schede della versione 1.6.0: ogni scheda ha anche le righe «Materiale» e
 «Con 2 in meno / 2 in più», e la partita a tema dà solo schieramento e regole di ciascuna squadra.
 Con la versione 1.6.3 gli spazi delle partite brevi e del blocco di tensione sono saliti a circa
-150 m² a giocatore.
+150 m² a giocatore. Con la versione 1.6.6 la preventiva contro tre attaccanti alti è il 3+2, con il
+4+2 come alternativa.
 
 **Prompt**
 
@@ -23,7 +24,11 @@ Con la versione 1.6.3 gli spazi delle partite brevi e del blocco di tensione son
 
 Ipotesi: giocatori che lavorano di giorno, rosa di 20 giocatori di movimento + 2 portieri, campo 105 × 68 m.
 
-**Il conteggio per domenica.** Il loro esterno veloce che resta alto, all'altezza dei loro centrocampisti e pronto a partire, conta come una punta: davanti hanno quindi 3 attaccanti. Dietro la linea della palla teniamo **4+2**: DCD, DCS, TD e TS, più MD e MS davanti a loro. Nella loro metà campo attaccano in 4 (AS, TQ, PC, AD): avremo meno uomini in area e più equilibrio. Se il loro esterno rientra sotto la linea dei loro centrocampisti, non conta più come punta: si torna a **3+2** e il terzino lontano si alza.
+**Il conteggio per domenica.** Il loro esterno veloce che resta alto, all'altezza dei loro centrocampisti e pronto a partire, conta come una punta: davanti hanno quindi 3 attaccanti. Dietro la linea della palla teniamo **3+2**: DCD, DCS e il terzino sul lato dell'esterno veloce, più MD e MS davanti a loro. In linea siamo tre contro tre: un mediano marca una delle due punte e così un centrale resta libero. Nella loro metà campo attaccano in 5: AS, TQ, PC, AD e l'altro terzino.
+
+**Quando non basta.** Il 3+2 regge a tre condizioni: i loro tre sono già marcati, i più vicini alla palla aggrediscono subito, chi difende in linea tiene la loro velocità. Se una manca, o per difendere un vantaggio, resta dietro anche l'altro terzino (**4+2**) e si attacca in 4. La condizione da guardare è la terza, perché il loro esterno è molto veloce: se martedì e giovedì il terzino non lo tiene, domenica si parte in 4+2.
+
+Se il loro esterno rientra sotto la linea dei loro centrocampisti, non conta più come punta: si resta in 3+2, ma il mediano non deve più marcare una punta.
 
 ## Tabella della settimana
 
@@ -54,14 +59,14 @@ Prima di iniziare, ogni giocatore dà il suo valore sulla scala dello sforzo per
 
 ### Preventiva pronta al fischio
 **Momento e intenzione di squadra:** transizione difensiva: chiudere il centro davanti alla nostra linea difensiva appena perdiamo palla nella loro metà campo.
-**Principio allenato:** la preventiva si prepara mentre attacchiamo (4+2 contro 3 attaccanti alti).
+**Principio allenato:** la preventiva si prepara mentre attacchiamo (3+2 contro 3 attaccanti alti).
 **Spazio e giocatori:** 70 × 68 m, dai 35 m dalla loro porta fino alla nostra porta; P + 10 v 4, allenatore con palloni.
 **Materiale:** 1 porta grande, 2 porte piccole da 3 m, 15 palloni con l'allenatore, 6 coni, fratini 10 + 4.
 **Regole e punteggio:** Attacchiamo 2 porte piccole (3 m) sulla linea di fondo del campo; i 4 avversari possono solo intercettare, senza contrasti. Al fischio, in un momento sempre diverso, l'allenatore dà un pallone nuovo a uno dei 4, che attaccano la nostra porta: il loro gol vale 2. Se recuperiamo palla, attacchiamo subito le porte piccole: 1 punto.
-**Leve:** più facile → i loro attaccanti alti scendono da 3 a 2 (preventiva 3+2) | più difficile → l'allenatore serve direttamente in profondità verso l'esterno veloce (ripresa del gioco).
-**Con 2 in meno / 2 in più:** 2 in meno → P + 8 v 4: tolti dal nostro attacco, la preventiva resta 4+2 | 2 in più → entrano a ogni fischio al posto di 2 compagni, che contano la preventiva da fuori.
-**Domande nelle pause:** «Quanti eravamo dietro la palla?» / «Chi doveva chiudere il centro?»
-**Cosa osservare:** Al fischio siamo già 4+2 sotto la linea della palla? Ogni difensore della preventiva sta tra la porta e il suo attaccante? Sull'esterno veloce c'è qualcuno abbastanza vicino da anticipare? Il portiere è fuori dai pali?
+**Leve:** più facile → i loro attaccanti alti scendono da 3 a 2 | più difficile → l'allenatore serve direttamente in profondità verso l'esterno veloce (ripresa del gioco).
+**Con 2 in meno / 2 in più:** 2 in meno → P + 8 v 4: tolti dal nostro attacco, la preventiva resta 3+2 | 2 in più → entrano a ogni fischio al posto di 2 compagni, che contano la preventiva da fuori.
+**Domande nelle pause:** «Quanti eravamo dietro la palla?» / «Chi era libero?»
+**Cosa osservare:** Al fischio siamo già 3+2 sotto la linea della palla? I loro tre sono tutti marcati e un difensore è libero? Sull'esterno veloce c'è qualcuno abbastanza vicino da anticipare? Il portiere è fuori dai pali?
 **Serie e recupero:** 3 × 5′, 2′ di recupero. Chi è fuori a ogni fischio conta ad alta voce i compagni dietro la palla, poi entra a rotazione.
 
 ### 4 v 4 con un attaccante che resta alto
@@ -87,16 +92,16 @@ Prima di iniziare, ogni giocatore dà il suo valore sulla scala dello sforzo per
 
 Intensità media e sforzi lunghi, niente sprint massimali. Non andare oltre 85′ e non aggiungere esercitazioni nuove.
 
-### Attaccare nella loro metà con la preventiva 4+2
+### Attaccare nella loro metà con la preventiva 3+2
 **Momento e intenzione di squadra:** attacco organizzato → transizione difensiva: attaccare nella loro metà campo tenendo chiuso il centro davanti alla nostra linea difensiva.
 **Principio allenato:** la preventiva si prepara mentre attacchiamo (scala di squadra).
 **Spazio e giocatori:** campo intero 105 × 68 m, P + 10 v 9 + P (circa 340 m² a giocatore).
 **Materiale:** 2 porte grandi, 20 palloni con l'allenatore a metà campo, fratini 10 + 9.
 **Regole e punteggio:** Ogni azione parte da un pallone dell'allenatore a noi nella loro metà campo. Loro difendono con un blocco di 6 e tengono 3 giocatori alti (2 punte + 1 esterno) che non rientrano sotto la metà campo. Il nostro gol vale 1, o 2 se arriva entro 8″ da un recupero nella loro metà. Il loro gol in ripartenza vale 2.
-**Leve:** più facile → i loro giocatori alti scendono da 3 a 2 (preventiva 3+2) | più difficile → il loro blocco sale da 6 a 7 (P + 10 v 10 + P): perdiamo più palloni.
+**Leve:** più facile → i loro giocatori alti scendono da 3 a 2 | più difficile → il loro blocco sale da 6 a 7 (P + 10 v 10 + P): perdiamo più palloni.
 **Con 2 in meno / 2 in più:** 2 in meno → P + 9 v 8 + P su 96 × 68 m, sempre con 3 dei loro alti | 2 in più → nella terza serie entrano al posto di 2 compagni che hanno giocato più di 60′ domenica.
 **Domande nelle pause:** «Quanti eravamo dietro la palla quando l'abbiamo persa?» / «Chi doveva chiudere il centro?»
-**Cosa osservare:** Quando la palla entra nella loro metà, siamo 4+2 sotto la linea della palla? Sulla palla persa riaggrediamo solo con almeno 3 compagni entro 10 m dalla palla? Se la riaggressione fallisce, il mediano più vicino temporeggia e chiude il passaggio verticale? Con palla scoperta la linea si ferma e scende quando il portatore carica il calcio?
+**Cosa osservare:** Quando la palla entra nella loro metà, siamo 3+2 sotto la linea della palla, con i loro tre marcati? Il terzino tiene la velocità dell'esterno, o serve il 4+2? Sulla palla persa riaggrediamo solo con almeno 3 compagni entro 10 m dalla palla? Se la riaggressione fallisce, il mediano più vicino temporeggia e chiude il passaggio verticale?
 **Serie e recupero:** 4 × 8′, 2′ di recupero.
 
 ### Partita a tema: il loro piano
@@ -108,7 +113,7 @@ Intensità media e sforzi lunghi, niente sprint massimali. Non andare oltre 85�
 **Leve:** più facile → il loro esterno parte in linea con i loro centrocampisti (ripresa del gioco) | più difficile → dobbiamo tirare entro 15″ da quando superiamo la metà campo (tempo).
 **Con 2 in meno / 2 in più:** 2 in meno → P + 9 v 9 + P su 96 × 68 m | 2 in più → nella seconda serie entrano al posto di 2 compagni che hanno giocato più di 60′ domenica.
 **Domande nelle pause:** «Quale spazio volevano usare?» / «Quanti eravamo dietro la palla?»
-**Cosa osservare:** Quando il loro esterno rientra passiamo a 3+2? Il terzino sul lato dell'esterno veloce resta tra lui e la porta? Il portiere accorcia fuori dall'area sui lanci in profondità?
+**Cosa osservare:** Quando il loro esterno rientra, il mediano smette di marcare la punta e torna davanti alla difesa? Il terzino sul lato dell'esterno veloce resta tra lui e la porta? Il portiere accorcia fuori dall'area sui lanci in profondità?
 **Serie e recupero:** 2 × 9′, 2′ di recupero.
 
 ---
@@ -118,7 +123,7 @@ Intensità media e sforzi lunghi, niente sprint massimali. Non andare oltre 85�
 - **Attivazione breve (10′).**
 - **Velocità (15′):** scheda sotto.
 - **Palle inattive (20′):** quelle della settimana. Su ogni nostro piazzato decidiamo prima chi resta fuori: uno in più dei loro giocatori rimasti alti, perché ogni palla inattiva finisce in una transizione.
-- **Piano gara (15′):** 11 contro 11 a ritmo basso, senza opposizione piena. Proviamo le posizioni della preventiva 4+2 quando la palla entra nella loro metà e il passaggio a 3+2 quando il loro esterno rientra.
+- **Piano gara (15′):** 11 contro 11 a ritmo basso, senza opposizione piena. Proviamo le posizioni della preventiva 3+2 quando la palla entra nella loro metà e il passaggio a 4+2, con una sola chiamata dalla panchina, per difendere un vantaggio.
 
 ### Anticipo e profondità
 **Momento e intenzione di squadra:** transizione difensiva → offensiva: anticipare il passaggio verticale verso il loro attaccante, poi usare subito lo spazio dietro la loro linea difensiva.
@@ -141,7 +146,7 @@ Intensità media e sforzi lunghi, niente sprint massimali. Non andare oltre 85�
 - **RPE alto o recupero dichiarato scarso:** meno serie o niente blocco di tensione.
 - I minuti indicati sono un punto di partenza, non un dogma.
 
-**Alla prossima partita verifica:** ogni volta che perdiamo palla nella loro metà campo, quanti siamo sotto la linea della palla (4+2 con il loro esterno alto, 3+2 quando rientra) e quante ripartenze arrivano al tiro.
+**Alla prossima partita verifica:** ogni volta che perdiamo palla nella loro metà campo, quanti siamo sotto la linea della palla (3+2, o 4+2 se difendiamo un vantaggio), se i loro attaccanti alti erano tutti marcati e quante ripartenze arrivano al tiro.
 
 ---
 

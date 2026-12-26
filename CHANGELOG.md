@@ -3,6 +3,16 @@
 All notable changes to the `modello-di-gioco-4231` skill. Versions follow
 [semantic versioning](https://semver.org/): a new minor version adds features, a patch fixes.
 
+## [1.6.6] - 2026-12-26
+
+### Changed
+- Rest defence against three strikers, as in the book: the 3+2 stays, with a holding midfielder
+  marking the third striker and one defender free, if the three are already marked, the nearest
+  players counter-press at once and the centre-backs can match their speed. The 4+2 is for when a
+  condition is missing or to defend a lead. Updated in `references/principi.md`, in the Italian copy
+  and in the ChatGPT and Gemini packs.
+- Example 2 (three-session week) rebuilt on the same rule.
+
 ## [1.6.5] - 2026-12-26
 
 ### Added
