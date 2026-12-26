@@ -33,9 +33,9 @@
 |---|---|---|
 | Costruzione | **2+4** con il portiere uomo in più | Contro due punte: portiere e due centrali fanno 3 contro 2 |
 | Costruzione contro tre punte | **3+2** | Uno dei mediani si inserisce tra i centrali, che si allargano; i terzini si alzano e quello sul lato debole entra vicino al secondo mediano |
-| Attacco nella loro metà | **2-3-5** (3-2-5 contro due punte) | Cinque giocatori davanti, uno in ogni corridoio (due fasce, due mezzi spazi, centro); terzino e ala dello stesso lato non stanno mai nello stesso corridoio |
+| Attacco nella loro metà | **2-3-5** (3-2-5 contro due o tre punte) | Cinque giocatori davanti, uno in ogni corridoio (due fasce, due mezzi spazi, centro); terzino e ala dello stesso lato non stanno mai nello stesso corridoio |
 | Attacco contro blocco basso | **2-2-6** | Ali larghissime e alte; i terzini entrano nei mezzi spazi. Si usa se il possesso è sicuro nella loro metà campo e davanti hanno lasciato un solo attaccante |
-| Perdita palla | **Preventiva 2+2 / 3+2 / 4+2** | Contata sui loro attaccanti alti (vedi `principi.md`) |
+| Perdita palla | **Preventiva 2+2 / 3+2 / 4+2** | Contata sui loro attaccanti alti, più uno (vedi `principi.md`). Non è il 3+2 della costruzione: lì il terzo in linea è un mediano, qui un terzino |
 | Difesa organizzata | **4-4-2** blocco medio-alto | Il trequartista affianca la punta; le ali rientrano all'altezza dei mediani |
 | Blocco basso | **4-5-1** | Il trequartista si abbassa tra i mediani |
 
@@ -101,7 +101,7 @@ Quando manca un profilo, **si cambia il compito, non il principio**.
 | Manca / condizione | Adattamento |
 |---|---|
 | Portiere poco bravo con i piedi | Niente costruzione dentro l'area; portiere come appoggio sicuro; uomo in più da un mediano che scende (3+2) oppure palla lunga e seconda palla |
-| Centrali lenti | La linea sale solo con palla coperta |
+| Centrali lenti | La linea sale solo con palla coperta; contro tre punte la preventiva è il 4+2 |
 | Mancano terzini di ruolo | Si passa all'1-3-5-2, con le ali da quinti (se hanno corsa e difendono nell'uno contro uno) |
 | Ala che preferisce venire dentro | L'ampiezza la dà il terzino |
 | Punta che preferisce venire incontro | La profondità la attacca il trequartista |

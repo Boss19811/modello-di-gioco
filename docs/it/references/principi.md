@@ -115,7 +115,7 @@ anticiparlo. Il portiere sta fuori dai pali.
 **Riaggressione (selettiva)**: parte se la palla si perde vicino ai giocatori più avanzati e
 almeno tre compagni sono entro circa 10 m dalla palla. I più vicini (di solito i quattro
 davanti e il mediano più vicino) aggrediscono chi ha palla e chiudono le opzioni vicine; chi
-pressa chiude con il corpo il cambio di gioco lungo. Il mediano si stacca soltanto se alle sue spalle rimane la superiorità sulle loro punte. Terzino lontano e altro mediano stringono. L'obiettivo è
+pressa chiude con il corpo il cambio di gioco lungo. Il mediano si stacca soltanto se alle sue spalle rimane la superiorità sulle loro punte: contro tre, mai quello che marca la terza. Terzino lontano e altro mediano stringono. L'obiettivo è
 recuperare nei primi secondi (circa 5″ sono un riferimento, non un cronometro).
 
 **Se la riaggressione fallisce**: il mediano più vicino temporeggia senza buttarsi, indirizza

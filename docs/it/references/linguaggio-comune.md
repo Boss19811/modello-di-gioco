@@ -98,7 +98,7 @@ Si chiarisce l'obiettivo e si lascia ai giocatori la scelta della soluzione, sem
 
 | Italiano | English | Significato |
 |---|---|---|
-| Preventiva | Rest defence | Chi resta dietro la palla mentre attacchiamo, contato sui loro attaccanti alti |
+| Preventiva | Rest defence | Chi resta dietro la palla mentre attacchiamo, contato sui loro attaccanti alti, più uno |
 | Riaggressione | Counter-press | Pressione immediata dei più vicini dopo la palla persa |
 | Palla coperta | Covered ball | Chi ha palla non può lanciare: è pressato, di spalle o controlla un pallone difficile |
 | Palla scoperta | Uncovered ball | Chi ha palla è a testa alta, con il corpo già pronto a lanciare alle spalle della nostra linea |

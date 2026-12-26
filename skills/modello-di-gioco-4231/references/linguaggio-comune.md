@@ -108,7 +108,7 @@ rule.
 
 | English | Italiano | Meaning |
 |---|---|---|
-| Rest defence | Preventiva | Players kept behind the ball while attacking, counted on their high attackers |
+| Rest defence | Preventiva | Players kept behind the ball while attacking, counted on their high attackers, plus one |
 | Counter-press | Riaggressione | Immediate pressure by the nearest players after losing the ball |
 | Covered ball | Palla coperta | The carrier cannot play long: pressed, back to goal or controlling a difficult ball |
 | Uncovered ball | Palla scoperta | The carrier has head up and body open to play behind our line |

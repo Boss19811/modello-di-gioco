@@ -3,6 +3,15 @@
 All notable changes to the `modello-di-gioco-4231` skill. Versions follow
 [semantic versioning](https://semver.org/): a new minor version adds features, a patch fixes.
 
+## [1.6.7] - 2026-12-26
+
+### Fixed
+- The other files now follow the 1.6.6 rule on three strikers: 3-2-5 in attack against two or three
+  strikers, 4+2 against three with slow centre-backs, "plus one" wherever the count is named, and the
+  holding midfielder who marks the third striker does not join the counter-press.
+- The 3+2 of the build-up and the 3+2 of the rest defence are told apart.
+- Tactical board: with `"lang": "it"` the arrow legend is in Italian by default.
+
 ## [1.6.6] - 2026-12-26
 
 ### Changed

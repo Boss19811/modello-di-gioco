@@ -97,7 +97,7 @@ week), MD+4 Thursday, MD-2 Friday, MD-1 Saturday.
 | Our press beaten easily | Did we press without a trigger, or with the team stretched? | Press only on the four triggers and with the team compact; curved runs that close the inside pass | MD+4 themed match; MD-2 the triggers of the front two |
 | Many crosses conceded from one flank | Does the winger drop to the midfield line? Does the full-back face their winger alone? | 4-4-2 block with the winger back on the midfield line; the far full-back and the other midfielder tuck in; delay, do not dive in | MD+4 defensive situation on that flank |
 | Possession but no chances against a low block | How many in the last row? Do we arrive in the box or wait in it? | 2-3-5 with five in the last row; 2-2-6 only with the ball settled in their half and one of their strikers high; cut-back from the by-line | MD+4 attack situation in their half |
-| Few counter-attacks after winning the ball | Does the player who wins it already know who is running? | Depth first if it is there; the front four go, at least two stay below the ball line | MD+4 transitions inside every drill; MD-2 speed drill |
+| Few counter-attacks after winning the ball | Does the player who wins it already know who is running? | Depth first if it is there; the front four go, at least two (one more than their strikers) stay below the ball line | MD+4 transitions inside every drill; MD-2 speed drill |
 | Team faded after 60′ | Is it fitness, or rotation and load? | Not a tactical fix: Thursday's duration in blocks with short rests at match pace, planned substitutions, from 60′ press only on the clearest triggers | MD+4 duration; load rules in the week plan |
 
 ## From the input to the corrective week

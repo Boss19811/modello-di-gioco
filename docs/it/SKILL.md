@@ -104,7 +104,7 @@ l'utente chieda di non farle.
 - **Sistema**: 1-4-2-3-1, portiere compreso. I ruoli restano, le posizioni cambiano con il momento.
 - **Costruzione**: 2+4 con il portiere uomo in più contro due punte; 3+2 (un mediano scende
   tra i centrali) contro tre.
-- **Attacco nella loro metà campo**: 2-3-5 (3-2-5 contro due punte); 2-2-6 solo contro un
+- **Attacco nella loro metà campo**: 2-3-5 (3-2-5 contro due o tre punte); 2-2-6 solo contro un
   blocco basso, quando il possesso è consolidato nella loro metà campo e davanti hanno lasciato una sola punta.
 - **Difesa**: 4-4-2 a blocco medio-alto (il trequartista affianca la punta); 4-5-1 nel
   blocco basso.
