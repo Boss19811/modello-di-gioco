@@ -3,6 +3,16 @@
 All notable changes to the `modello-di-gioco-4231` skill. Versions follow
 [semantic versioning](https://semver.org/): a new minor version adds features, a patch fixes.
 
+## [1.6.5] - 2026-12-26
+
+### Added
+- Sources: the README and the top of `references/principi.md` name A. Cervera for the order of
+  choices after winning the ball and for the response to a failed counter-press.
+
+### Changed
+- README: the drills the skill writes are no longer called "original". Many have forms that coaches
+  have long used, so a similar one may already be published elsewhere.
+
 ## [1.6.4] - 2026-12-26
 
 ### Added

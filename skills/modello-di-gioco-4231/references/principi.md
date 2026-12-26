@@ -1,5 +1,9 @@
 # Principles of the model
 
+> The order of choices after winning the ball and the response to a failed counter-press follow
+> A. Cervera (*Modelo Organizacional-Estratégico de entrenamiento en fútbol*, 2017). Wording and
+> role tasks are the author's.
+
 ## Contents
 - The four moments
 - Three levels of principles

@@ -329,6 +329,8 @@ cover a number or a label, or do not match the card.
   R. Verheijen and M. Lucassen, *Designing Training Situations* (Football Coach Evolution, 2025).
   The four advantages are the superiorities described by F. Seirul·lo. The week follows tactical
   periodisation, as in J. Couto Reis, *La sustentabilidad del Morfociclo Patrón* (MC Sports, 2018).
+  The order of choices after winning the ball and the response to a failed counter-press follow
+  A. Cervera, *Modelo Organizacional-Estratégico de entrenamiento en fútbol* (MC Sports, 3rd ed., 2017).
   The book lists its sources chapter by chapter. Wording, examples and boards are the author's;
   none of these authors has reviewed or endorsed the skill.
 - **Adaptations by the skill** (always declared in its answers): the 2-session week, the
@@ -341,8 +343,9 @@ cover a number or a label, or do not match the card.
 
 The skill summarises the method in new words. The book's field stories, case studies,
 complete indicator tables, its two-session week, its eight-week starting guide and its
-catalogue of drills stay **exclusive to the book**. The drills the skill writes are original,
-built with the book's method.
+catalogue of drills stay **exclusive to the book**. The skill writes its drills with the book's
+method. Many have forms that coaches have long used, so a similar one may already be published
+elsewhere.
 
 ### License
 
@@ -623,7 +626,9 @@ se i pallini si sovrappongono, coprono un numero o una scritta, o non corrispond
   R. Verheijen e M. Lucassen, *Designing Training Situations* (Football Coach Evolution, 2025).
   I quattro vantaggi sono le superiorità descritte da F. Seirul·lo. La settimana segue la
   periodizzazione tattica, come in J. Couto Reis, *La sustentabilidad del Morfociclo Patrón*
-  (MC Sports, 2018). Il libro elenca le sue fonti capitolo per capitolo. Parole, esempi e lavagne
+  (MC Sports, 2018). L'ordine delle scelte dopo il recupero e la risposta alla riaggressione fallita
+  seguono A. Cervera, *Modelo Organizacional-Estratégico de entrenamiento en fútbol* (MC Sports,
+  3ª ed., 2017). Il libro elenca le sue fonti capitolo per capitolo. Parole, esempi e lavagne
   sono dell'autore; nessuno di questi autori ha rivisto o approvato la skill.
 - **Adattamenti della skill** (dichiarati sempre nelle risposte): la settimana a 2 sedute, i
   dettagli della doppia del mercoledì, l'input compatto della partita e i casi di assenza, la
@@ -635,8 +640,9 @@ se i pallini si sovrappongono, coprono un numero o una scritta, o non corrispond
 
 La skill riassume il metodo con parole nuove. Gli episodi «Dal campo», i casi studio, le
 tabelle complete degli indicatori, la settimana a due sedute, la guida delle prime otto
-settimane e il catalogo delle esercitazioni restano **esclusivi del libro**. Le esercitazioni che
-la skill scrive sono originali, costruite con il metodo del libro.
+settimane e il catalogo delle esercitazioni restano **esclusivi del libro**. La skill scrive le sue
+esercitazioni con il metodo del libro. Molte hanno forme che gli allenatori usano da tempo, quindi
+una simile può essere già pubblicata altrove.
 
 ### Licenza
 

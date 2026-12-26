@@ -2,6 +2,8 @@
 
 > Versione italiana da leggere di `skills/modello-di-gioco-4231/references/principi.md`.
 
+> L'ordine delle scelte dopo il recupero e la risposta alla riaggressione fallita seguono A. Cervera (*Modelo Organizacional-Estratégico de entrenamiento en fútbol*, 2017). Parole e compiti dei ruoli sono dell'autore.
+
 ## Indice
 - I quattro momenti
 - Tre livelli di principi
