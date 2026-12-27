@@ -15,14 +15,15 @@ sidebar, then the **Skills** tab.
   a free account shows.
 
 **What was tested:** way B, on 24 December 2026, with a free account and ChatGPT in Italian: the
-project, two sessions and the tactical boards. After the test we only emptied the example team in
-`2-method.md`, which ChatGPT had taken for the real one. Way A follows OpenAI's help pages and has
+project, two sessions and the tactical boards. After the test we emptied the example team in
+`2-method.md`, which ChatGPT had taken for the real one, gave the skill its new name and took the
+formation out of the instructions and the request. Way A follows OpenAI's help pages and has
 not been tested yet. The English button names may differ slightly: if something is not as described,
-[tell us](https://github.com/Boss19811/modello-di-gioco-4231/issues/new/choose).
+[tell us](https://github.com/Boss19811/modello-di-gioco/issues/new/choose).
 
 ### Way A: upload the skill
 
-1. Download [`modello-di-gioco-4231-skill.zip`](https://github.com/Boss19811/modello-di-gioco-4231/releases/latest/download/modello-di-gioco-4231-skill.zip).
+1. Download [`modello-di-gioco-skill.zip`](https://github.com/Boss19811/modello-di-gioco/releases/latest/download/modello-di-gioco-skill.zip).
    Do not unzip it.
 2. Open **Plugins** → **Skills**, click **Add** (or **Create**) → **Upload from your computer** and
    choose the zip.
@@ -32,10 +33,10 @@ not been tested yet. The English button names may differ slightly: if something 
 
 ### Way B: create a project
 
-1. Download [`modello-4231-chatgpt.zip`](https://github.com/Boss19811/modello-di-gioco-4231/raw/main/docs/guides/modello-4231-chatgpt.zip)
+1. Download [`modello-di-gioco-chatgpt.zip`](https://github.com/Boss19811/modello-di-gioco/raw/main/docs/guides/modello-di-gioco-chatgpt.zip)
    and unzip it. It contains three files: `1-rules.md`, `2-method.md` and `lavagna.py`.
 2. In the ChatGPT sidebar move the mouse over **Projects** and click **+**. Call the project
-   "Game model 1-4-2-3-1" and click **Create project**.
+   "Game model" and click **Create project**.
 3. In the project open the **Sources** tab, click **Add source** → **Upload file** and choose the
    three files together. **Check that the three names appear in the list.** If the list stays
    empty, drag the files onto that page.
@@ -43,7 +44,7 @@ not been tested yet. The English button names may differ slightly: if something 
    and click **Save**:
 
 ```text
-You are my football coaching assistant for a 1-4-2-3-1.
+You are my football coaching assistant: you help me build and train my team's game model.
 Before you answer, read 1-rules.md and follow it exactly. When it names another file, read the
 part with that name in 2-method.md. Do not answer from general knowledge when the files cover
 the topic.
@@ -66,10 +67,13 @@ A project is not a real skill: ChatGPT consults the files but may skip a rule. I
 ### Try it
 
 ```text
-I coach a senior amateur team and we play a 1-4-2-3-1. We train on Tuesday, Thursday and Friday
+I coach a senior amateur team. We train on Tuesday, Thursday and Friday
 and play on Sunday. Our next opponent presses high with two strikers. Prepare Thursday's
 session on building out from the back.
 ```
+
+If your team plays another formation, add it to the request: without one, the skill assumes a
+1-4-2-3-1 and says so.
 
 It is working if every drill card has the equipment, one easier and one harder lever and the
 version with 2 fewer or 2 more players, and if the answer ends with the line that names the book.
@@ -129,14 +133,15 @@ laterale, poi la scheda **Skill**.
   quello che compare con un account gratuito.
 
 **Che cosa è stato provato:** la strada B, il 24 dicembre 2026, con un account gratuito e ChatGPT in
-italiano: il progetto, due sedute e le lavagne tattiche. Dopo la prova abbiamo solo svuotato la
-squadra di esempio in `2-method.md`, che ChatGPT aveva preso per quella vera. La strada A segue le
+italiano: il progetto, due sedute e le lavagne tattiche. Dopo la prova abbiamo svuotato la
+squadra di esempio in `2-method.md`, che ChatGPT aveva preso per quella vera, dato alla skill il nuovo
+nome e tolto il modulo dalle istruzioni e dalla richiesta. La strada A segue le
 pagine di aiuto di OpenAI e non è ancora stata provata. I nomi dei pulsanti possono cambiare: se qualcosa è diverso,
-[segnalacelo](https://github.com/Boss19811/modello-di-gioco-4231/issues/new/choose).
+[segnalacelo](https://github.com/Boss19811/modello-di-gioco/issues/new/choose).
 
 ### Strada A: carica la skill
 
-1. Scarica [`modello-di-gioco-4231-skill.zip`](https://github.com/Boss19811/modello-di-gioco-4231/releases/latest/download/modello-di-gioco-4231-skill.zip).
+1. Scarica [`modello-di-gioco-skill.zip`](https://github.com/Boss19811/modello-di-gioco/releases/latest/download/modello-di-gioco-skill.zip).
    Non scompattarlo.
 2. Apri **Plugins** → **Skills**, clicca **Add** (o **Create**) → **Upload from your computer** e
    scegli lo zip.
@@ -146,10 +151,10 @@ pagine di aiuto di OpenAI e non è ancora stata provata. I nomi dei pulsanti pos
 
 ### Strada B: crea un progetto
 
-1. Scarica [`modello-4231-chatgpt.zip`](https://github.com/Boss19811/modello-di-gioco-4231/raw/main/docs/guides/modello-4231-chatgpt.zip)
+1. Scarica [`modello-di-gioco-chatgpt.zip`](https://github.com/Boss19811/modello-di-gioco/raw/main/docs/guides/modello-di-gioco-chatgpt.zip)
    e scompattalo. Contiene tre file: `1-rules.md`, `2-method.md` e `lavagna.py`.
 2. Nella barra laterale di ChatGPT passa il mouse su **Progetti** e clicca **+**. Chiama il progetto
-   «Modello di gioco 1-4-2-3-1» e clicca **Crea progetto**.
+   «Modello di gioco» e clicca **Crea progetto**.
 3. Nel progetto apri la scheda **Fonti**, clicca **Aggiungi fonte** → **Carica file** e scegli i tre
    file insieme. **Controlla che i tre nomi compaiano nell'elenco.** Se l'elenco resta vuoto,
    trascina i file su quella pagina.
@@ -157,7 +162,7 @@ pagine di aiuto di OpenAI e non è ancora stata provata. I nomi dei pulsanti pos
    incolla questo e clicca **Salva**:
 
 ```text
-Sei il mio assistente per allenare una squadra di calcio con l'1-4-2-3-1.
+Sei il mio assistente: mi aiuti a costruire e allenare il modello di gioco della mia squadra di calcio.
 Prima di rispondere leggi 1-rules.md e seguilo alla lettera. Quando nomina un altro file, leggi la
 parte con quel nome in 2-method.md. Non rispondere con conoscenze generali se i file trattano
 l'argomento.
@@ -180,10 +185,13 @@ scrivi «Rileggi 1-rules.md e correggi la risposta».
 ### Provala
 
 ```text
-Alleno una prima squadra dilettante e giochiamo con l'1-4-2-3-1. Ci alleniamo martedì, giovedì e
+Alleno una prima squadra dilettante. Ci alleniamo martedì, giovedì e
 venerdì e giochiamo la domenica. Il prossimo avversario pressa alto con due punte. Preparami la
 seduta di giovedì sulla costruzione dal basso.
 ```
+
+Se la tua squadra gioca con un altro modulo, scrivilo nella richiesta: se non lo indichi, la skill
+ipotizza un 1-4-2-3-1 e lo dichiara.
 
 Sta funzionando se ogni scheda ha il materiale, una leva più facile e una più difficile e la
 versione con 2 giocatori in meno o in più, e se la risposta finisce con la riga che cita il libro.

@@ -1,6 +1,6 @@
 # Un linguaggio comune
 
-> Versione italiana da leggere di `skills/modello-di-gioco-4231/references/linguaggio-comune.md`.
+> Versione italiana da leggere di `skills/modello-di-gioco/references/linguaggio-comune.md`.
 
 > Le quattro fasi, le intenzioni e i quattro criteri sono il vocabolario di R. Verheijen, R. Marić e M. Lucassen (*Analysing Football*, 2024; *Designing Training Situations*, 2025). Parole ed esempi sono dell'autore.
 

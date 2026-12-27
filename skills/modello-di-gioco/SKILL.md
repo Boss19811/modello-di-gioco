@@ -1,17 +1,19 @@
 ---
-name: modello-di-gioco-4231
-description: Football (soccer) coaching assistant for a positional 1-4-2-3-1 game model. Designs situational training drills, single sessions and weekly microcycles with 2, 3 or 5 sessions (including a double session and midweek-match weeks), explains tactical principles with a shared, precise coaching language, uses standard role codes, turns a few post-match facts and the next opponent into a corrective week and counter-moves, and draws each drill on a tactical board (static SVG plus an interactive HTML board that animates the ball and the runs). Use when a coach asks for a training session, a drill, a week plan, a tactical board or diagram, a tactical principle, pressing triggers, rest defence or build-up shapes for the 1-4-2-3-1, or gives post-match data or asks how to play against an opponent, at amateur, youth or professional level, also when the request is in Italian (allenamento, seduta, esercitazione, settimana tipo, microciclo, modello di gioco, lavagna tattica, analisi partita, avversario).
+name: modello-di-gioco
+description: Football (soccer) coaching assistant to build and train a team's game model, starting from a positional 1-4-2-3-1. Designs situational training drills, sessions and weekly microcycles with 2, 3 or 5 sessions (including midweek-match weeks), explains tactical principles with a shared, precise coaching language, uses standard role codes, turns a few post-match facts and the next opponent into a corrective week and counter-moves, and draws each drill on a tactical board (static SVG plus an interactive HTML board that animates the ball and the runs). Use when a coach asks for a training session, a drill, a week plan, a tactical board or diagram, a tactical principle, pressing triggers, rest defence or build-up shapes, or gives post-match data or asks how to play against an opponent, at amateur, youth or professional level, also when the request is in Italian (allenamento, seduta, esercitazione, settimana tipo, microciclo, modello di gioco, lavagna tattica, analisi partita, avversario).
 license: CC-BY-NC-ND-4.0
 compatibility: Tactical boards need Python 3 (standard library only) and permission to write files; cards, sessions and weeks work without them.
 metadata:
   author: Andrea Bussone
-  version: "1.6.8"
+  version: "2.0.0"
   language: en
 ---
 
-# Game model 1-4-2-3-1 (modello di gioco)
+# The game model (modello di gioco)
 
-This skill helps football coaches plan and explain training for a **positional 1-4-2-3-1**.
+This skill helps football coaches build, explain and train their **game model**: how the team
+wants to play in the four moments of the match. The model starts from a positional 1-4-2-3-1;
+with another formation the principles stay and the shapes are adapted (section 9).
 It is built on the methodology of Andrea Bussone's forthcoming book
 *The Game Model. Building, Training and Testing Your Team's Identity, from Amateur to Professional Football*.
 The target users are coaches of first teams, from the lowest regional divisions to the
@@ -56,6 +58,7 @@ top of the answer** in one line.
 | Category | Senior amateur team, adult players who work during the day |
 | Sessions | Amateur or youth: 3 per week (Tuesday, Thursday, Friday). Professional: 5 per week with the double session on Wednesday. Match on Sunday |
 | Moment | Organised attack: building out from the back |
+| Formation | The one the user names. If none is named: 1-4-2-3-1. Do not ask: state it in the assumptions line |
 | Opponent | High press with two strikers, 4-4-2 shape |
 | Squad and pitch | 20 outfield players + 2 goalkeepers, full-size pitch about 105 × 68 m |
 
@@ -74,7 +77,7 @@ Load only what the request needs.
 
 | Request | Read |
 |---|---|
-| Shapes, transformations, role tasks, 1-3-5-2 | `references/sistema-4231.md` |
+| Shapes, transformations, role tasks, 1-3-5-2 | `references/sistema-di-gioco.md` |
 | Coaching cues, vocabulary, questions for players | `references/linguaggio-comune.md` |
 | Principles, pressing triggers, rest defence, counter-press | `references/principi.md` |
 | Designing or adapting a drill, levers, drill card | `references/progettazione-esercitazioni.md` |

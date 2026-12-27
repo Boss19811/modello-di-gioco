@@ -1,7 +1,7 @@
 # Esempio 2 – Settimana tipo a 3 allenamenti (prompt in italiano)
 
-Generato con la skill `modello-di-gioco-4231` (versione 1.0.0) il 15 dicembre 2026,
-dal secondo prompt pronto del README. L'output è riportato così come l'ha scritto l'agente,
+Generato con la skill `modello-di-gioco` (versione 1.0.0) il 15 dicembre 2026,
+dal prompt qui sotto. L'output è riportato così come l'ha scritto l'agente,
 tranne il formato delle schede della versione 1.6.0: ogni scheda ha anche le righe «Materiale» e
 «Con 2 in meno / 2 in più», e la partita a tema dà solo schieramento e regole di ciascuna squadra.
 Con la versione 1.6.3 gli spazi delle partite brevi e del blocco di tensione sono saliti a circa

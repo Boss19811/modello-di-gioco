@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Maintenance checks for the modello-di-gioco-4231 repository.
+"""Maintenance checks for the modello-di-gioco repository.
 
 Run from anywhere:  python3 tools/check_repo.py
 Exit code 0 = all good, 1 = something to fix. Standard library only.
@@ -24,7 +24,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILL = ROOT / "skills" / "modello-di-gioco-4231"
+SKILL = ROOT / "skills" / "modello-di-gioco"
 IT = ROOT / "docs" / "it"
 problems = []
 

@@ -1,6 +1,6 @@
 # Progettare le situazioni di allenamento
 
-> Versione italiana da leggere di `skills/modello-di-gioco-4231/references/progettazione-esercitazioni.md`.
+> Versione italiana da leggere di `skills/modello-di-gioco/references/progettazione-esercitazioni.md`.
 
 ## Indice
 - Prima la situazione, poi le domande

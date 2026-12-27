@@ -1,6 +1,6 @@
 # Codici dei ruoli
 
-> Versione italiana da leggere di `skills/modello-di-gioco-4231/references/codici-ruolo.md`.
+> Versione italiana da leggere di `skills/modello-di-gioco/references/codici-ruolo.md`.
 
 Si usano nelle intestazioni delle sedute, nelle spiegazioni, nelle osservazioni e nei
 disegni, non nelle voci «Spazio e giocatori» e «Regole e punteggio» di una scheda. In inglese i codici inglesi, in italiano

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build docs/guides/modello-4231-gemini.zip, the version of the skill to upload to Gemini.
+"""Build docs/guides/modello-di-gioco-gemini.zip, the version of the skill to upload to Gemini.
 
 Run from anywhere after changing the skill:  python3 tools/build_gemini_pack.py
 Standard library only. See docs/guides/gemini.md for how coaches use the file.
@@ -10,13 +10,14 @@ instructions that need them. SKILL.md is in the main folder of the zip, as Gemin
 Every edit must match exactly once: if SKILL.md changes, this script stops and says where.
 """
 import re
+import shutil
 import sys
 import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILL = ROOT / "skills" / "modello-di-gioco-4231"
-PACK = ROOT / "docs" / "guides" / "modello-4231-gemini.zip"
+SKILL = ROOT / "skills" / "modello-di-gioco"
+PACK = ROOT / "docs" / "guides" / "modello-di-gioco-gemini.zip"
 
 EDITS = [
     (r", turns a few post-match facts and the next opponent into a corrective week and "
@@ -33,7 +34,7 @@ EDITS = [
     (r"### Tactical board\n.*?(?=\n## 8\.)",
      "### Tactical boards\n\nThis version has no tactical boards. Mention them only if the user asks "
      "for one: say in\none line that they are in the full skill at "
-     "https://github.com/Boss19811/modello-di-gioco-4231,\nand describe the set-up in words.\n"),
+     "https://github.com/Boss19811/modello-di-gioco,\nand describe the set-up in words.\n"),
     (r" Every board also carries it, in the `credit` field\.", ""),
     (r"; each\nboard has as many dots.*?no warnings`\.", "."),
 ]
@@ -59,4 +60,6 @@ with zipfile.ZipFile(PACK, "w", zipfile.ZIP_DEFLATED) as z:
         info.compress_type = zipfile.ZIP_DEFLATED
         info.external_attr = 0o644 << 16
         z.writestr(info, content.encode("utf-8"))
+# Until the links on andreabussone.com use the new name: the same file under the old one.
+shutil.copyfile(PACK, PACK.with_name("modello-4231-gemini.zip"))
 print(f"{PACK.relative_to(ROOT)}: version {version}, {len(files)} files")

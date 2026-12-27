@@ -1,7 +1,7 @@
 # Example 1 – Situational session (English prompt)
 
-Generated with the `modello-di-gioco-4231` skill (version 1.0.0) on 15 December 2026,
-from the first ready-made prompt of the README. The output is reproduced as the agent wrote it,
+Generated with the `modello-di-gioco` skill (version 1.0.0) on 15 December 2026,
+from the prompt below. The output is reproduced as the agent wrote it,
 except for the v1.6.0 card format: each card now also has the Equipment and "With 2 fewer / 2 more"
 lines, and the themed match gives only the shape and rules of each side.
 

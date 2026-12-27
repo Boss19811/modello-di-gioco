@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check an answer written with the modello-di-gioco-4231 skill against the skill's rules.
+"""Check an answer written with the modello-di-gioco skill against the skill's rules.
 
 Usage:  python3 tools/check_answer.py answer.md [more.md ...]
 Exit code 0 = no errors, 1 = at least one error. Standard library only.

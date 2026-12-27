@@ -22,7 +22,7 @@
 </head>
 <body>
 <div class="bar"><button id="b-play">▶ Guarda l&#x27;esempio</button><button id="b-step">⏭ Un passo</button><button id="b-undo">↶ Annulla</button><button id="b-reset">↺ Posizioni iniziali</button><button id="b-arrows">Frecce sì/no</button><button id="b-png">⬇ Salva PNG</button><button id="b-svg">⬇ Salva SVG</button><button id="b-print">🖨 Stampa</button></div>
-<div class="bar bibs"><span>Fratini:</span><label><span class="selname" data-team="A">Noi: 1-4-2-3-1 in cos…</span> <select data-team="A"><option value="">colore della lavagna</option><option value="red">Rosso</option><option value="blue">Blu</option><option value="yellow">Giallo fluo</option><option value="green">Verde</option><option value="white">Bianco</option><option value="orange">Arancio</option><option value="black">Nero</option></select></label><label><span class="selname" data-team="B">Avversario: 4-4-2, pr…</span> <select data-team="B"><option value="">colore della lavagna</option><option value="red">Rosso</option><option value="blue">Blu</option><option value="yellow">Giallo fluo</option><option value="green">Verde</option><option value="white">Bianco</option><option value="orange">Arancio</option><option value="black">Nero</option></select></label><span id="cb-warn" style="display:none">Rosso contro verde: circa 1 uomo su 12 non distingue bene questi colori. Meglio giallo e blu.</span><span id="same-warn" style="display:none">Due squadre con lo stesso colore.</span></div>
+<div class="bar bibs"><span>Fratini:</span><label><span class="selname" data-team="A">Noi: costruzione 2+4</span> <select data-team="A"><option value="">colore della lavagna</option><option value="red">Rosso</option><option value="blue">Blu</option><option value="yellow">Giallo fluo</option><option value="green">Verde</option><option value="white">Bianco</option><option value="orange">Arancio</option><option value="black">Nero</option></select></label><label><span class="selname" data-team="B">Avversario: 4-4-2, pr…</span> <select data-team="B"><option value="">colore della lavagna</option><option value="red">Rosso</option><option value="blue">Blu</option><option value="yellow">Giallo fluo</option><option value="green">Verde</option><option value="white">Bianco</option><option value="orange">Arancio</option><option value="black">Nero</option></select></label><span id="cb-warn" style="display:none">Rosso contro verde: circa 1 uomo su 12 non distingue bene questi colori. Meglio giallo e blu.</span><span id="same-warn" style="display:none">Due squadre con lo stesso colore.</span></div>
 <div class="hint">Trascina i giocatori per spostarli. «Guarda l&#x27;esempio» anima palla e movimenti; «Un passo» mostra un passaggio alla volta, per spiegarlo alla squadra.</div>
 <div id="board">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 -58.0 780.0 900.0" width="780" height="900" font-family="Helvetica, Arial, sans-serif" role="img">
@@ -192,15 +192,15 @@
 <text x="16.0" y="-32.0" fill="#ffffff" font-size="20" font-weight="700">Costruzione 2+4 contro due punte</text>
 <text x="16.0" y="-11.0" fill="#cfe8d6" font-size="14">Attacco organizzato · P + DCS + DCD contro 2 punte = 3 contro 2 · il portiere è l&#x27;uomo in più</text>
 <circle class="key" data-team="A" cx="24.0" cy="760.0" r="8" fill="#1f5fbf" stroke="#ffffff" stroke-width="1.5"/>
-<text class="keytxt" data-team="A" x="46.0" y="765.0" fill="#ffffff" font-size="14">Noi: 1-4-2-3-1 in costruzione 2+4</text>
-<circle class="key" data-team="B" cx="317.5" cy="760.0" r="8" fill="#f2c200" stroke="#ffffff" stroke-width="1.5"/>
-<text class="keytxt" data-team="B" x="339.5" y="765.0" fill="#ffffff" font-size="14">Avversario: 4-4-2, pressing alto con due punte</text>
-<circle class="key" data-team="GK" cx="24.0" cy="784.0" r="8" fill="#2e2e2e" stroke="#ffffff" stroke-width="1.5"/>
-<text class="keytxt" data-team="GK" x="46.0" y="789.0" fill="#ffffff" font-size="14">Portiere</text>
-<line x1="122.0" y1="784.0" x2="146.0" y2="784.0" stroke="#ffffff" stroke-width="2.4"  marker-end="url(#head-pass)"/>
-<text x="152.0" y="789.0" fill="#ffffff" font-size="14">Passaggio</text>
-<line x1="235.5" y1="784.0" x2="259.5" y2="784.0" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="8 6" marker-end="url(#head-run)"/>
-<text x="265.5" y="789.0" fill="#ffffff" font-size="14">Corsa</text>
+<text class="keytxt" data-team="A" x="46.0" y="765.0" fill="#ffffff" font-size="14">Noi: costruzione 2+4</text>
+<circle class="key" data-team="B" cx="220.0" cy="760.0" r="8" fill="#f2c200" stroke="#ffffff" stroke-width="1.5"/>
+<text class="keytxt" data-team="B" x="242.0" y="765.0" fill="#ffffff" font-size="14">Avversario: 4-4-2, pressing alto con due punte</text>
+<circle class="key" data-team="GK" cx="611.0" cy="760.0" r="8" fill="#2e2e2e" stroke="#ffffff" stroke-width="1.5"/>
+<text class="keytxt" data-team="GK" x="633.0" y="765.0" fill="#ffffff" font-size="14">Portiere</text>
+<line x1="16.0" y1="784.0" x2="40.0" y2="784.0" stroke="#ffffff" stroke-width="2.4"  marker-end="url(#head-pass)"/>
+<text x="46.0" y="789.0" fill="#ffffff" font-size="14">Passaggio</text>
+<line x1="129.5" y1="784.0" x2="153.5" y2="784.0" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="8 6" marker-end="url(#head-run)"/>
+<text x="159.5" y="789.0" fill="#ffffff" font-size="14">Corsa</text>
 <text x="16.0" y="814.0" fill="#cfe8d6" font-size="11.5" font-style="italic">Metodologia tratta dal libro in uscita &quot;Il modello di gioco. Costruire, allenare e verificare l&#x27;identità di gioco nel</text>
 <text x="16.0" y="830.0" fill="#cfe8d6" font-size="11.5" font-style="italic">calcio, dalla Terza Categoria ai professionisti&quot; di Andrea Bussone.</text>
 </svg>

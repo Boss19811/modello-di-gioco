@@ -1,7 +1,7 @@
 # Squadra / Team
 
 <!--
-Optional team file for the modello-di-gioco-4231 skill. Copy it to your project folder as
+Optional team file for the modello-di-gioco skill. Copy it to your project folder as
 squadra.md (or team.md), fill in what you know and delete what you do not need. The skill reads
 it before planning and asks fewer questions.
 File squadra facoltativo: copialo nella cartella del progetto come squadra.md (o team.md),

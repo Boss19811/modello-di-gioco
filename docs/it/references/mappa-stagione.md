@@ -1,6 +1,6 @@
 # Mappa della stagione (adattamento della skill)
 
-> Versione italiana da leggere di `skills/modello-di-gioco-4231/references/mappa-stagione.md`.
+> Versione italiana da leggere di `skills/modello-di-gioco/references/mappa-stagione.md`.
 
 > I periodi della stagione del libro e il suo piano di preparazione **non** fanno parte di questa
 > skill. Questa mappa è un adattamento generico costruito dalla skill con principi che contiene
@@ -56,7 +56,7 @@ Gli strati, in ordine (vedi `principi.md`, «Insegnare a strati»):
 - **Partita di coppa infrasettimanale**: si usa la settimana con la partita infrasettimanale di
   `settimana-professionisti.md`, adattata alla rosa; nessun elemento nuovo quella settimana.
 - **Campo pesante o ghiacciato, vento, poca luce**: si decide in settimana quando uscire corti e
-  quando giocare lungo e seconda palla (`sistema-4231.md`); si tengono le esercitazioni e si
+  quando giocare lungo e seconda palla (`sistema-di-gioco.md`); si tengono le esercitazioni e si
   riduce solo togliendo giocatori.
 - **Molte assenze** (malattie, lavoro, esami): si tiene il principio della settimana e si usa la
   riga «Con 2 in meno» di ogni scheda.

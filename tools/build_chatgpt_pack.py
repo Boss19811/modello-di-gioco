@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build docs/guides/modello-4231-chatgpt.zip, the three files for a ChatGPT project.
+"""Build docs/guides/modello-di-gioco-chatgpt.zip, the three files for a ChatGPT project.
 
 Run from anywhere after changing the skill:  python3 tools/build_chatgpt_pack.py
 Standard library only. See docs/guides/chatgpt.md for how coaches use the files.
@@ -9,17 +9,18 @@ Standard library only. See docs/guides/chatgpt.md for how coaches use the files.
 lavagna.py    the tactical board script, unchanged
 """
 import re
+import shutil
 import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILL = ROOT / "skills" / "modello-di-gioco-4231"
-PACK = ROOT / "docs" / "guides" / "modello-4231-chatgpt.zip"
+SKILL = ROOT / "skills" / "modello-di-gioco"
+PACK = ROOT / "docs" / "guides" / "modello-di-gioco-chatgpt.zip"
 
 skill_md = (SKILL / "SKILL.md").read_text(encoding="utf-8")
 version = re.search(r'version: "(.*?)"', skill_md).group(1)
-note = (f"<!-- Andrea Bussone, CC BY-NC-ND 4.0. Built from the skill modello-di-gioco-4231, "
-        f"version {version}: https://github.com/Boss19811/modello-di-gioco-4231 -->\n")
+note = (f"<!-- Andrea Bussone, CC BY-NC-ND 4.0. Built from the skill modello-di-gioco, "
+        f"version {version}: https://github.com/Boss19811/modello-di-gioco -->\n")
 
 rules = note + """\
 > **How the files fit together.** These are the rules to follow. Where they name a file such as
@@ -56,4 +57,6 @@ with zipfile.ZipFile(PACK, "w", zipfile.ZIP_DEFLATED) as z:
         info.compress_type = zipfile.ZIP_DEFLATED
         info.external_attr = 0o644 << 16
         z.writestr(info, text.encode("utf-8"))
+# Until the links on andreabussone.com use the new name: the same file under the old one.
+shutil.copyfile(PACK, PACK.with_name("modello-4231-chatgpt.zip"))
 print(f"{PACK.relative_to(ROOT)}: version {version}, {len(files)} files")

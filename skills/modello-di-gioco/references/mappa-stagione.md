@@ -52,7 +52,7 @@ Layers, in order (see `principi.md`, "Teaching in layers"):
 - **Cup match in midweek**: use the midweek-match week in `settimana-professionisti.md`, scaled
   to the squad; no new item that week.
 - **Heavy or frozen pitch, wind, short daylight**: decide in the week when to build short and
-  when to play long and second ball (`sistema-4231.md`); keep the drills, shrink only by
+  when to play long and second ball (`sistema-di-gioco.md`); keep the drills, shrink only by
   removing players.
 - **Many absences** (illness, work, exams): keep the principle of the week and use the
   "With 2 fewer" line of each card.

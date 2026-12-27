@@ -1,15 +1,15 @@
 {
   "name": "modello-di-gioco",
-  "description": "Andrea Bussone's football coaching skills: the positional 1-4-2-3-1 game model, in English and Italian.",
+  "description": "Andrea Bussone's football coaching skills: build and train your team's game model, in English and Italian.",
   "owner": {
     "name": "Andrea Bussone",
     "url": "https://github.com/Boss19811"
   },
   "plugins": [
     {
-      "name": "modello-di-gioco-4231",
+      "name": "modello-di-gioco",
       "source": "./",
-      "description": "Football coaching assistant for a positional 1-4-2-3-1 game model, with animated tactical boards. English and Italian."
+      "description": "Football coaching assistant to build and train your team's game model, with animated tactical boards. English and Italian."
     }
   ]
 }

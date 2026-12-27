@@ -1,6 +1,8 @@
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC_BY--NC--ND_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
-# Modello di gioco 1-4-2-3-1 – Agent Skill for football coaches
+# The Game Model · Modello di gioco – Agent Skill for football coaches
+
+**Build, train and test your team's playing identity.** · *Costruisci, allena e verifica l'identità di gioco della tua squadra.*
 
 > **It is not an app: it is a free method you add to ChatGPT, Claude or Gemini.**
 > Step-by-step guides: [ChatGPT](docs/guides/chatgpt.md#english) · [Claude](#install-claude-ai) · [Gemini](docs/guides/gemini.md#english)
@@ -17,10 +19,10 @@
 animated tactical board.*
 
 **Install** · claude.ai: download
-[`modello-di-gioco-4231-skill.zip`](https://github.com/Boss19811/modello-di-gioco-4231/releases/latest/download/modello-di-gioco-4231-skill.zip)
+[`modello-di-gioco-skill.zip`](https://github.com/Boss19811/modello-di-gioco/releases/latest/download/modello-di-gioco-skill.zip)
 and upload it ([how](#install-claude-ai)) · [Gemini](docs/guides/gemini.md) ·
 [ChatGPT](docs/guides/chatgpt.md) · Claude Code, Copilot, Cursor, Codex, Gemini CLI and more:
-`npx skills add Boss19811/modello-di-gioco-4231` · [70-second demo video](docs/media/demo.mp4)
+`npx skills add Boss19811/modello-di-gioco` · [70-second demo video](docs/media/demo.mp4)
 
 https://github.com/user-attachments/assets/ccbebc57-49a6-4fa2-a5d3-c4008295236c
 
@@ -33,8 +35,11 @@ https://github.com/user-attachments/assets/ccbebc57-49a6-4fa2-a5d3-c4008295236c
 ## English
 
 A free **Agent Skill** that turns your AI assistant (claude.ai, Claude Code, GitHub Copilot,
-Cursor and other agents) into a training assistant built around a **positional 1-4-2-3-1
-game model**.
+Cursor and other agents) into an assistant that helps you build and train your team's
+**game model**: how you want to play with the ball, without it, and when it changes hands.
+
+The method starts from a positional 1-4-2-3-1. If your team plays another formation, say so in the
+request: the principles and the language stay, the shapes are adapted.
 
 It is made for coaches of first teams, **from the lowest regional divisions (Italian Terza
 Categoria) to the professionals**, and for youth coaches. Amateur and youth teams usually have
@@ -61,12 +66,12 @@ The methodology comes from the forthcoming book by UEFA A coach Andrea Bussone,
   game, opponent or pressure). Say "proceed" and it uses sensible defaults and states them.
 - **Remembers your team** if you keep an optional `squadra.md` file (category, training
   days, pitch, equipment, usual numbers): fewer questions every time. Template in
-  [`assets/squadra.md`](skills/modello-di-gioco-4231/assets/squadra.md).
+  [`assets/squadra.md`](skills/modello-di-gioco/assets/squadra.md).
 - **Maps the season**: what to teach when, moving to the next layer of the model only when
   the previous one holds.
 - **Turns your last match into next week's plan**: paste a few facts in two short lines (where
   you lost the ball, how you conceded, where the build-up got stuck, fitness and absences, the
-  next opponent's system and press) and it picks the problem of the week, the 1-4-2-3-1 answer
+  next opponent's system and press) and it picks the problem of the week, the answer in the model
   (2+4 or 3+2 build-up, pressing triggers, rest-defence count, line-up by available players)
   and the days to train it. It works from what you write: it does not watch video.
 - **Replies in your language** (English or Italian) and ends every card with a reference to
@@ -88,17 +93,17 @@ The methodology comes from the forthcoming book by UEFA A coach Andrea Bussone,
 ### Repository structure
 
 ```
-modello-di-gioco-4231/
+modello-di-gioco/
 ├─ README.md
 ├─ LICENSE                         CC BY-NC-ND 4.0, official legal code
 ├─ CHANGELOG.md · CONTRIBUTING.md
 ├─ .claude-plugin/                 Claude Code plugin and marketplace manifests
-├─ skills/modello-di-gioco-4231/   ← the skill to install
+├─ skills/modello-di-gioco/   ← the skill to install
 │  ├─ SKILL.md
 │  ├─ scripts/lavagna.py           tactical board generator (Python 3, no extra packages)
 │  ├─ assets/squadra.md            optional team file template
 │  └─ references/
-│     ├─ sistema-4231.md
+│     ├─ sistema-di-gioco.md
 │     ├─ linguaggio-comune.md
 │     ├─ principi.md
 │     ├─ progettazione-esercitazioni.md
@@ -128,9 +133,9 @@ modello-di-gioco-4231/
 
 #### claude.ai (web and desktop app): no programming needed
 
-1. Download [**`modello-di-gioco-4231-skill.zip`**](https://github.com/Boss19811/modello-di-gioco-4231/releases/latest/download/modello-di-gioco-4231-skill.zip)
+1. Download [**`modello-di-gioco-skill.zip`**](https://github.com/Boss19811/modello-di-gioco/releases/latest/download/modello-di-gioco-skill.zip)
    (direct link to the latest version). Do not unzip it. From the
-   [releases page](https://github.com/Boss19811/modello-di-gioco-4231/releases), the file is at
+   [releases page](https://github.com/Boss19811/modello-di-gioco/releases), the file is at
    the bottom, under **Assets**: do not take the two "Source code" files.
 2. In claude.ai, turn on code execution: **Settings → Capabilities → "Code execution and file
    creation"** (in the newer layout: "Create and edit files"). On Team and Enterprise plans an
@@ -157,7 +162,7 @@ Available on Free, Pro, Max, Team and Enterprise plans
 With [Node.js](https://nodejs.org) installed, run in your project folder:
 
 ```bash
-npx skills add Boss19811/modello-di-gioco-4231
+npx skills add Boss19811/modello-di-gioco
 ```
 
 It asks which tools you use and copies the skill to the right folder. Add `-g` to install it
@@ -166,24 +171,24 @@ for all your projects.
 #### Claude Code plugin
 
 ```text
-/plugin install modello-di-gioco-4231 --marketplace Boss19811/modello-di-gioco-4231
+/plugin install modello-di-gioco --marketplace Boss19811/modello-di-gioco
 ```
 
-(On Claude Code versions before 2.1.275: `/plugin marketplace add Boss19811/modello-di-gioco-4231`,
-then `/plugin install modello-di-gioco-4231@modello-di-gioco`.)
+(On Claude Code versions before 2.1.275: `/plugin marketplace add Boss19811/modello-di-gioco`,
+then `/plugin install modello-di-gioco@modello-di-gioco`.)
 
 #### Copy the folder by hand
 
-Download the repository from [github.com/Boss19811/modello-di-gioco-4231](https://github.com/Boss19811/modello-di-gioco-4231) (green **Code** button → *Download ZIP*, or `git clone`), then copy
-the folder **`skills/modello-di-gioco-4231/`** (the whole folder, not only `SKILL.md`) into
-the skills folder of your tool. The folder name must stay `modello-di-gioco-4231`.
+Download the repository from [github.com/Boss19811/modello-di-gioco](https://github.com/Boss19811/modello-di-gioco) (green **Code** button → *Download ZIP*, or `git clone`), then copy
+the folder **`skills/modello-di-gioco/`** (the whole folder, not only `SKILL.md`) into
+the skills folder of your tool. The folder name must stay `modello-di-gioco`.
 
 | Tool | Project (only this project) | Personal (all your projects) |
 |---|---|---|
-| **Claude Code** | `.claude/skills/modello-di-gioco-4231/` | `~/.claude/skills/modello-di-gioco-4231/` |
-| **GitHub Copilot** (VS Code, CLI, cloud agent) | `.github/skills/modello-di-gioco-4231/` | `~/.copilot/skills/modello-di-gioco-4231/` |
-| **Cursor** | `.cursor/skills/modello-di-gioco-4231/` | `~/.cursor/skills/modello-di-gioco-4231/` |
-| **Codex** | `.agents/skills/modello-di-gioco-4231/` | `~/.agents/skills/modello-di-gioco-4231/` |
+| **Claude Code** | `.claude/skills/modello-di-gioco/` | `~/.claude/skills/modello-di-gioco/` |
+| **GitHub Copilot** (VS Code, CLI, cloud agent) | `.github/skills/modello-di-gioco/` | `~/.copilot/skills/modello-di-gioco/` |
+| **Cursor** | `.cursor/skills/modello-di-gioco/` | `~/.cursor/skills/modello-di-gioco/` |
+| **Codex** | `.agents/skills/modello-di-gioco/` | `~/.agents/skills/modello-di-gioco/` |
 | **Gemini CLI** | `.gemini/skills/` or `.agents/skills/` | `~/.gemini/skills/` or `~/.agents/skills/` |
 | **OpenCode** | `.opencode/skills/`, `.claude/skills/` or `.agents/skills/` | `~/.config/opencode/skills/` or `~/.agents/skills/` |
 | **Amp** | `.agents/skills/` or `.claude/skills/` | `~/.config/agents/skills/` or `~/.agents/skills/` |
@@ -191,9 +196,9 @@ the skills folder of your tool. The folder name must stay `modello-di-gioco-4231
 Example (macOS / Linux, personal install for Claude Code):
 
 ```bash
-git clone https://github.com/Boss19811/modello-di-gioco-4231.git modello-di-gioco-4231
+git clone https://github.com/Boss19811/modello-di-gioco.git modello-di-gioco
 mkdir -p ~/.claude/skills
-cp -r modello-di-gioco-4231/skills/modello-di-gioco-4231 ~/.claude/skills/
+cp -r modello-di-gioco/skills/modello-di-gioco ~/.claude/skills/
 ```
 
 Notes:
@@ -202,7 +207,7 @@ Notes:
   tool in the same project, a single copy in `.agents/skills/` (or `.claude/skills/` without
   Codex and Gemini CLI) is enough.
 - Restart the agent (or open a new chat) after copying. In Claude Code you can also call the
-  skill directly with `/modello-di-gioco-4231`.
+  skill directly with `/modello-di-gioco`.
 - **Tactical boards need Python 3** (already on macOS and most Linux systems; on Windows,
   install it from python.org) and an agent that can write files in your project. Boards are
   saved in a `lavagne/` folder. Without Python, the skill still writes the cards and saves the
@@ -221,72 +226,75 @@ Notes:
 
 ### Ready-made prompts
 
+Add your formation if you want: without one, the skill assumes a 1-4-2-3-1 and says so.
+
 **1. A situational session**
 
 ```text
-I coach a Promozione team (regional amateur level) and we play a 1-4-2-3-1. Against teams
+I coach a Promozione team (regional amateur level). Against teams
 that defend in a 4-4-2 mid block our attacking midfielder never receives facing forward
 between the lines, and we end up crossing from deep. Create a situational training session
 for Thursday. We train three times a week (Tuesday, Thursday, Friday) and play on Sunday.
 ```
 
-Result: [`examples/01-situational-session-en.md`](examples/01-situational-session-en.md)
+The same request, with the formation added, gave
+[`examples/01-situational-session-en.md`](examples/01-situational-session-en.md)
 
 **2. A typical week with 3 sessions**
 
 ```text
-I coach an Eccellenza team with a 1-4-2-3-1. We train on Tuesday, Thursday and Friday and
+I coach an Eccellenza team. We train on Tuesday, Thursday and Friday and
 play on Sunday. Last Sunday we conceded two counter-attack goals after losing the ball in
 their half. Our next opponent plays with two strikers and a very fast winger who stays high.
 Plan my typical week with 3 training sessions.
 ```
 
-The Italian version of this prompt was used for
+The Italian version of this prompt, with the formation added, was used for
 [`examples/02-settimana-3-sedute-it.md`](examples/02-settimana-3-sedute-it.md): the skill
 answers in the language of the prompt.
 
 **3. A professional week: 5 sessions with the Wednesday double**
 
 ```text
-I coach a Serie C team with a 1-4-2-3-1. We train five times a week, with a double session
+I coach a Serie C team. We train five times a week, with a double session
 on Wednesday, and play on Sunday. Last Sunday we pressed almost always without waiting for
 the trigger and they beat our first line of pressure many times. Our next opponent builds
 up with three centre-backs and two holding midfielders. Plan my week.
 ```
 
-The Italian version of this prompt was used for
+The Italian version of this prompt, with the formation added, was used for
 [`examples/03-settimana-professionisti-it.md`](examples/03-settimana-professionisti-it.md).
 
 **4. A session with tactical boards**
 
 ```text
-I coach an Eccellenza team with a 1-4-2-3-1. We train on Tuesday, Thursday and Friday and
+I coach an Eccellenza team. We train on Tuesday, Thursday and Friday and
 play on Sunday. Against teams that press high with two strikers we struggle to build out from
 the back. Prepare my Thursday session with the tactical boards of the drills, and a board
 that shows how we set up in the build-up.
 ```
 
-The Italian version of this prompt was used for
+The Italian version of this prompt, with the formation added, was used for
 [`examples/04-seduta-con-lavagne-it.md`](examples/04-seduta-con-lavagne-it.md); its boards are in
 [`examples/lavagne/`](examples/lavagne/).
 
 **5. The week after a match, from a few facts**
 
 ```text
-I coach a Promozione team with a 1-4-2-3-1. We train on Tuesday, Thursday and Friday and play
+I coach a Promozione team. We train on Tuesday, Thursday and Friday and play
 on Sunday. Plan the corrective week from last Sunday's match:
 MATCH: L 1-2 away | LOST: left wing, our third, ~8 | CONCEDED: 1) counter after our corner 2) cross from our right | BUILD-UP: their 2 strikers on CBs and GK, we went long | FITNESS: faded after 60′; RB injured
 OPP: 4-4-2 | PRESS: high, 2 strikers, on back passes | THEY BUILD: long to a tall striker | THREATS: fast left winger stays high
 ```
 
 Every field is optional and Italian keys work too. The format is explained in
-[`references/analisi-partita-e-avversario.md`](skills/modello-di-gioco-4231/references/analisi-partita-e-avversario.md).
+[`references/analisi-partita-e-avversario.md`](skills/modello-di-gioco/references/analisi-partita-e-avversario.md).
 
 **6. A season map**
 
 ```text
 Map my season: Prima Categoria (regional amateur), three sessions a week, league from
-September to May with a Christmas break. We start from zero with the 1-4-2-3-1.
+September to May with a Christmas break. We start building our game model from zero.
 ```
 
 ### Maintenance checks
@@ -296,7 +304,7 @@ September to May with a Christmas break. We start from zero with the 1-4-2-3-1.
 English skill, so a change made on one side only is caught; that every example board renders
 with no warnings; that every example answer follows the skill's rules; that the plugin files
 and the changelog match the skill's version. GitHub runs it at every push (the *Actions* tab),
-and pushing a tag such as `v1.6.0` publishes a release with the claude.ai zip.
+and pushing a tag such as `v2.0.0` publishes a release with the claude.ai zip.
 
 `python3 tools/check_answer.py answer.md` checks any answer you saved: closing line, card
 fields, numbers instead of role codes, a goal or line in every drill, levers, the 2 fewer /
@@ -320,7 +328,7 @@ cover a number or a label, or do not match the card.
 
 ### Where the method comes from
 
-- **From the book** (summarised in new words): the 1-4-2-3-1 model and its shapes, the
+- **From the book** (summarised in new words): the model, which starts from a 1-4-2-3-1, and its shapes, the
   principles of the four moments, the shared coaching language, how a situational drill is
   designed, the 3-session and 5-session weeks.
 - **Whose ideas the book builds on**: the four phases of the action, the team and individual
@@ -374,7 +382,11 @@ esercitazioni e disegna ciascuna su una lavagna tattica animata.*
 
 Una **Agent Skill** gratuita che trasforma il tuo assistente di intelligenza artificiale
 (claude.ai, Claude Code, GitHub Copilot, Cursor e altri agenti) in un assistente per
-l'allenamento costruito su un **modello di gioco 1-4-2-3-1 posizionale**.
+l'allenamento che ti aiuta a costruire e allenare il **modello di gioco** della tua squadra: come
+vuoi giocare con la palla, senza palla e quando la palla cambia padrone.
+
+Il metodo parte da un 1-4-2-3-1 posizionale. Se la tua squadra gioca con un altro modulo, scrivilo
+nella richiesta: i principi e il linguaggio restano, le forme si adattano.
 
 È pensata per chi allena prime squadre, **dalla Terza Categoria ai professionisti**, e per chi
 lavora nel **settore giovanile**. Dilettanti e giovanili hanno di solito **due o tre sedute a
@@ -401,13 +413,13 @@ La metodologia è tratta dal libro in uscita dell'allenatore UEFA A Andrea Busso
   della partita, avversario o pressione). Se scrivi «procedi», usa valori predefiniti e li dichiara.
 - **Si ricorda della tua squadra** se tieni un file facoltativo `squadra.md` (categoria, giorni
   di allenamento, campo, materiale, numeri abituali): meno domande ogni volta. Modello in
-  [`assets/squadra.md`](skills/modello-di-gioco-4231/assets/squadra.md).
+  [`assets/squadra.md`](skills/modello-di-gioco/assets/squadra.md).
 - **Disegna la mappa della stagione**: cosa insegnare e quando, passando allo strato successivo
   del modello solo quando il precedente tiene.
 - **Trasforma l'ultima partita nel piano della settimana**: incolli pochi dati in due righe
   (dove avete perso palla, come avete preso gol, dove si è bloccata l'uscita, forma e assenze,
   sistema e pressione del prossimo avversario) e sceglie il problema della settimana, la
-  risposta dell'1-4-2-3-1 (uscita a 2+4 o 3+2, segnali di pressione, conteggio della preventiva,
+  risposta del modello (uscita a 2+4 o 3+2, segnali di pressione, conteggio della preventiva,
   formazione in base ai disponibili) e i giorni in cui allenarla. Lavora su quello che scrivi:
   non guarda video.
 - **Risponde nella tua lingua** e chiude ogni scheda con il riferimento al libro.
@@ -431,9 +443,9 @@ La versione italiana della skill e dei file di riferimento, da leggere, è in
 
 #### claude.ai (web e app desktop): non serve programmare
 
-1. Scarica [**`modello-di-gioco-4231-skill.zip`**](https://github.com/Boss19811/modello-di-gioco-4231/releases/latest/download/modello-di-gioco-4231-skill.zip)
+1. Scarica [**`modello-di-gioco-skill.zip`**](https://github.com/Boss19811/modello-di-gioco/releases/latest/download/modello-di-gioco-skill.zip)
    (link diretto all'ultima versione). Non scompattarlo. Dalla
-   [pagina delle release](https://github.com/Boss19811/modello-di-gioco-4231/releases) il file è in
+   [pagina delle release](https://github.com/Boss19811/modello-di-gioco/releases) il file è in
    fondo, sotto **Assets**: non prendere i due file «Source code».
 2. In claude.ai attiva l'esecuzione del codice: **Impostazioni → Funzionalità → «Esecuzione del
    codice e creazione di file»** (nella nuova disposizione: «Crea e modifica file»). Nei piani
@@ -462,7 +474,7 @@ I nomi dei menu possono comparire in inglese.
 Con [Node.js](https://nodejs.org) installato, lancia nella cartella del progetto:
 
 ```bash
-npx skills add Boss19811/modello-di-gioco-4231
+npx skills add Boss19811/modello-di-gioco
 ```
 
 Chiede quali strumenti usi e copia la skill nella cartella giusta. Aggiungi `-g` per
@@ -471,24 +483,24 @@ installarla per tutti i tuoi progetti.
 #### Plugin di Claude Code
 
 ```text
-/plugin install modello-di-gioco-4231 --marketplace Boss19811/modello-di-gioco-4231
+/plugin install modello-di-gioco --marketplace Boss19811/modello-di-gioco
 ```
 
-(Con versioni di Claude Code precedenti alla 2.1.275: `/plugin marketplace add Boss19811/modello-di-gioco-4231`,
-poi `/plugin install modello-di-gioco-4231@modello-di-gioco`.)
+(Con versioni di Claude Code precedenti alla 2.1.275: `/plugin marketplace add Boss19811/modello-di-gioco`,
+poi `/plugin install modello-di-gioco@modello-di-gioco`.)
 
 #### Copia della cartella a mano
 
-Scarica il repository da [github.com/Boss19811/modello-di-gioco-4231](https://github.com/Boss19811/modello-di-gioco-4231) (pulsante verde **Code** → *Download ZIP*, oppure `git clone`) e copia
-la cartella **`skills/modello-di-gioco-4231/`** (tutta la cartella, non solo `SKILL.md`) nella
-cartella delle skill del tuo strumento. Il nome della cartella deve restare `modello-di-gioco-4231`.
+Scarica il repository da [github.com/Boss19811/modello-di-gioco](https://github.com/Boss19811/modello-di-gioco) (pulsante verde **Code** → *Download ZIP*, oppure `git clone`) e copia
+la cartella **`skills/modello-di-gioco/`** (tutta la cartella, non solo `SKILL.md`) nella
+cartella delle skill del tuo strumento. Il nome della cartella deve restare `modello-di-gioco`.
 
 | Strumento | Progetto (solo questo progetto) | Personale (tutti i tuoi progetti) |
 |---|---|---|
-| **Claude Code** | `.claude/skills/modello-di-gioco-4231/` | `~/.claude/skills/modello-di-gioco-4231/` |
-| **GitHub Copilot** (VS Code, CLI, agente cloud) | `.github/skills/modello-di-gioco-4231/` | `~/.copilot/skills/modello-di-gioco-4231/` |
-| **Cursor** | `.cursor/skills/modello-di-gioco-4231/` | `~/.cursor/skills/modello-di-gioco-4231/` |
-| **Codex** | `.agents/skills/modello-di-gioco-4231/` | `~/.agents/skills/modello-di-gioco-4231/` |
+| **Claude Code** | `.claude/skills/modello-di-gioco/` | `~/.claude/skills/modello-di-gioco/` |
+| **GitHub Copilot** (VS Code, CLI, agente cloud) | `.github/skills/modello-di-gioco/` | `~/.copilot/skills/modello-di-gioco/` |
+| **Cursor** | `.cursor/skills/modello-di-gioco/` | `~/.cursor/skills/modello-di-gioco/` |
+| **Codex** | `.agents/skills/modello-di-gioco/` | `~/.agents/skills/modello-di-gioco/` |
 | **Gemini CLI** | `.gemini/skills/` o `.agents/skills/` | `~/.gemini/skills/` o `~/.agents/skills/` |
 | **OpenCode** | `.opencode/skills/`, `.claude/skills/` o `.agents/skills/` | `~/.config/opencode/skills/` o `~/.agents/skills/` |
 | **Amp** | `.agents/skills/` o `.claude/skills/` | `~/.config/agents/skills/` o `~/.agents/skills/` |
@@ -496,9 +508,9 @@ cartella delle skill del tuo strumento. Il nome della cartella deve restare `mod
 Esempio (macOS / Linux, installazione personale per Claude Code):
 
 ```bash
-git clone https://github.com/Boss19811/modello-di-gioco-4231.git modello-di-gioco-4231
+git clone https://github.com/Boss19811/modello-di-gioco.git modello-di-gioco
 mkdir -p ~/.claude/skills
-cp -r modello-di-gioco-4231/skills/modello-di-gioco-4231 ~/.claude/skills/
+cp -r modello-di-gioco/skills/modello-di-gioco ~/.claude/skills/
 ```
 
 Note:
@@ -507,7 +519,7 @@ Note:
   progetto usi più strumenti, basta una copia in `.agents/skills/` (o in `.claude/skills/` se
   non usi Codex e Gemini CLI).
 - Dopo la copia riavvia l'agente (o apri una nuova chat). In Claude Code puoi anche
-  richiamare la skill con `/modello-di-gioco-4231`.
+  richiamare la skill con `/modello-di-gioco`.
 - **Per le lavagne tattiche serve Python 3** (già presente su macOS e quasi tutti i Linux; su
   Windows si installa da python.org) e un agente che possa scrivere file nel progetto. Le
   lavagne vengono salvate nella cartella `lavagne/`. Senza Python la skill scrive comunque le
@@ -520,56 +532,58 @@ Note:
 
 ### Prompt pronti
 
+Se vuoi, aggiungi il tuo modulo: se non lo indichi, la skill ipotizza un 1-4-2-3-1 e lo dichiara.
+
 **1. Una seduta situazionale**
 
 ```text
-Alleno una squadra di Promozione e giochiamo con l'1-4-2-3-1. Contro le squadre che
+Alleno una squadra di Promozione. Contro le squadre che
 difendono con un 4-4-2 a blocco medio il nostro trequartista non riceve mai girato tra le
 linee e finiamo per crossare dalla trequarti. Preparami una seduta situazionale per il
 giovedì. Ci alleniamo tre volte a settimana (martedì, giovedì e venerdì) e giochiamo la domenica.
 ```
 
-La versione inglese di questo prompt ha prodotto
+La versione inglese di questo prompt, con il modulo indicato, ha prodotto
 [`examples/01-situational-session-en.md`](examples/01-situational-session-en.md).
 
 **2. Una settimana tipo a 3 allenamenti**
 
 ```text
-Alleno una squadra di Eccellenza con l'1-4-2-3-1. Ci alleniamo martedì, giovedì e venerdì
+Alleno una squadra di Eccellenza. Ci alleniamo martedì, giovedì e venerdì
 e giochiamo la domenica. Domenica scorsa abbiamo preso due gol in contropiede dopo aver perso
 palla nella loro metà campo. Il prossimo avversario gioca con due punte e un esterno molto
 veloce che resta alto. Preparami la settimana tipo a 3 allenamenti.
 ```
 
-Risultato: [`examples/02-settimana-3-sedute-it.md`](examples/02-settimana-3-sedute-it.md)
+Risultato, con il modulo indicato nella richiesta: [`examples/02-settimana-3-sedute-it.md`](examples/02-settimana-3-sedute-it.md)
 
 **3. Una settimana da professionisti: 5 sedute con la doppia del mercoledì**
 
 ```text
-Alleno una squadra di Serie C con l'1-4-2-3-1. Ci alleniamo cinque volte a settimana, con la
+Alleno una squadra di Serie C. Ci alleniamo cinque volte a settimana, con la
 doppia il mercoledì, e giochiamo la domenica. Domenica scorsa abbiamo pressato quasi sempre
 senza aspettare il segnale e ci hanno superato la prima linea di pressione molte volte. Il
 prossimo avversario costruisce con tre centrali e due mediani. Preparami la settimana.
 ```
 
-Risultato: [`examples/03-settimana-professionisti-it.md`](examples/03-settimana-professionisti-it.md)
+Risultato, con il modulo indicato nella richiesta: [`examples/03-settimana-professionisti-it.md`](examples/03-settimana-professionisti-it.md)
 
 **4. Una seduta con le lavagne tattiche**
 
 ```text
-Alleno una squadra di Eccellenza con l'1-4-2-3-1. Ci alleniamo martedì, giovedì e venerdì e
+Alleno una squadra di Eccellenza. Ci alleniamo martedì, giovedì e venerdì e
 giochiamo la domenica. Contro le squadre che pressano alto con due punte facciamo fatica a
 uscire dal basso. Preparami la seduta del giovedì con le lavagne tattiche delle esercitazioni,
 e una lavagna che mostri come ci disponiamo in costruzione.
 ```
 
-Risultato: [`examples/04-seduta-con-lavagne-it.md`](examples/04-seduta-con-lavagne-it.md), con le
+Risultato, con il modulo indicato nella richiesta: [`examples/04-seduta-con-lavagne-it.md`](examples/04-seduta-con-lavagne-it.md), con le
 lavagne in [`examples/lavagne/`](examples/lavagne/).
 
 **5. La settimana dopo una partita, da pochi dati**
 
 ```text
-Alleno una squadra di Promozione con l'1-4-2-3-1. Ci alleniamo martedì, giovedì e venerdì e
+Alleno una squadra di Promozione. Ci alleniamo martedì, giovedì e venerdì e
 giochiamo la domenica. Preparami la settimana correttiva partendo dalla partita di domenica:
 PARTITA: P 1-2 fuori | PP: fascia sinistra, nostra trequarti difensiva, ~8 | GS: 1) ripartenza dopo un nostro corner 2) cross dalla nostra destra | COSTRUZIONE: le loro 2 punte su centrali e P, abbiamo giocato lungo | FORMA: calati dopo il 60′; TD infortunato
 AVV: 4-4-2 | PRESSIONE: alta, 2 punte, sui retropassaggi | COSTRUISCONO: lungo su una punta alta | PERICOLI: ala sinistra veloce che resta alta
@@ -582,7 +596,7 @@ Ogni campo è facoltativo e vanno bene anche le chiavi inglesi. Il formato è sp
 
 ```text
 Fammi la mappa della stagione: Prima Categoria, tre allenamenti a settimana, campionato da
-settembre a maggio con la sosta di Natale. Partiamo da zero con l'1-4-2-3-1.
+settembre a maggio con la sosta di Natale. Partiamo da zero con il nostro modello di gioco.
 ```
 
 ### Controlli di manutenzione
@@ -592,7 +606,7 @@ settembre a maggio con la sosta di Natale. Partiamo da zero con l'1-4-2-3-1.
 codice) della skill inglese, così una modifica fatta da una parte sola viene segnalata; che ogni
 lavagna di esempio si generi senza avvisi; che ogni risposta di esempio rispetti le regole della
 skill; che i file del plugin e il changelog corrispondano alla versione della skill. GitHub lo
-esegue a ogni push (scheda *Actions*), e un tag come `v1.6.0` pubblica una release con lo zip
+esegue a ogni push (scheda *Actions*), e un tag come `v2.0.0` pubblica una release con lo zip
 per claude.ai.
 
 `python3 tools/check_answer.py risposta.md` controlla una risposta salvata: riga finale, voci
@@ -616,7 +630,7 @@ se i pallini si sovrappongono, coprono un numero o una scritta, o non corrispond
 
 ### Da dove viene il metodo
 
-- **Dal libro** (riassunto con parole nuove): il modello 1-4-2-3-1 e le sue disposizioni, i
+- **Dal libro** (riassunto con parole nuove): il modello, che parte da un 1-4-2-3-1, e le sue disposizioni, i
   principi dei quattro momenti, il linguaggio comune, come si progetta un'esercitazione
   situazionale, le settimane a 3 e a 5 sedute.
 - **Su quali idee si basa il libro**: le quattro fasi dell'azione, le intenzioni di squadra e

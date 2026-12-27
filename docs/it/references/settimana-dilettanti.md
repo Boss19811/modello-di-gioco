@@ -1,6 +1,6 @@
 # La settimana dei dilettanti: 3 o 2 sedute
 
-> Versione italiana da leggere di `skills/modello-di-gioco-4231/references/settimana-dilettanti.md`.
+> Versione italiana da leggere di `skills/modello-di-gioco/references/settimana-dilettanti.md`.
 
 Notazione: **G** è il giorno della partita. G+2 indica il secondo giorno dopo la gara, G-1 la vigilia.
 Nelle risposte in inglese si scrive MD+2, MD-1.

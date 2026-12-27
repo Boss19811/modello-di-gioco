@@ -1,4 +1,4 @@
-# The 1-4-2-3-1 and its transformations
+# The playing system and its transformations
 
 ## Contents
 - Reading the shapes

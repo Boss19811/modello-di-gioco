@@ -1,6 +1,6 @@
 # Esempio 4 – Seduta con le lavagne tattiche (prompt in italiano)
 
-Generato con la skill `modello-di-gioco-4231` (versione 1.3.0) il 17 dicembre 2026; le
+Generato con la skill `modello-di-gioco` (versione 1.3.0) il 17 dicembre 2026; le
 lavagne sono state aggiornate con la versione 1.3.1, che aggiunge i movimenti dei giocatori
 all'esempio animato. L'output è riportato così come l'ha scritto l'agente; solo i percorsi
 delle lavagne sono stati resi cliccabili. Le lavagne sono in [`lavagne/`](lavagne/): i file

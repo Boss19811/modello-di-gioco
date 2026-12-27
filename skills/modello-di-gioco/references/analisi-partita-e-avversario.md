@@ -13,7 +13,7 @@
 ## What this module does
 
 The coach pastes a few facts about the last match and the next opponent. The skill turns them
-into a corrective week: one problem to fix, the 1-4-2-3-1 solution that fixes it, and the days
+into a corrective week: one problem to fix, the solution in the model that fixes it, and the days
 where it is trained.
 
 - **The model does not change from match to match.** Only the details of the plan change:
@@ -81,11 +81,11 @@ rest defence. Answer what the input allows; leave the rest as "to watch in the m
 
 ## From symptom to solution
 
-The solutions come from the model's own content (`sistema-4231.md`, `principi.md`). Days are
+The solutions come from the model's own content (`sistema-di-gioco.md`, `principi.md`). Days are
 written for a Sunday match (in Italian answers G+2, G-1): MD+2 Tuesday, MD+3 Wednesday (5-session
 week), MD+4 Thursday, MD-2 Friday, MD-1 Saturday.
 
-| Symptom in the input | First thing to check | Solution in the 1-4-2-3-1 | Where in the week |
+| Symptom in the input | First thing to check | Solution in the model | Where in the week |
 |---|---|---|---|
 | Balls lost in our third against two pressing strikers | Is the GK used as the extra player? Do the holding midfielders move before the press? | 2+4: GK and centre-backs make 3 v 2; midfielders wait behind their strikers and go when the GK looks at the centre-back | MD+2 simple situation if it is the highest error; MD+4 build-up situation against two strikers; MD-2 GK and centre-back timing |
 | Balls lost in our third against three pressing players | Do we still build with two at the back? | 3+2 with a holding midfielder between the centre-backs, or the far full-back tucked in; GK weak with his feet: long ball and second ball | MD+4 situation against three; MD-2 the dropping midfielder's timing |
@@ -129,7 +129,7 @@ week), MD+4 Thursday, MD-2 Friday, MD-1 Saturday.
 ## Absences, player traits and rotation (adaptation by this skill)
 
 > The book gives the principle "change the task, not the principle" and the adaptation table in
-> `sistema-4231.md`. The cases below apply it to the match input: they are an adaptation built by
+> `sistema-di-gioco.md`. The cases below apply it to the match input: they are an adaptation built by
 > this skill. Say so when you use them.
 
 | Absence or trait | Effect on the plan |

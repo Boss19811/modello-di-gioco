@@ -1,6 +1,6 @@
-# L'1-4-2-3-1 e le sue trasformazioni
+# Il sistema di gioco e le sue trasformazioni
 
-> Versione italiana da leggere di `skills/modello-di-gioco-4231/references/sistema-4231.md`.
+> Versione italiana da leggere di `skills/modello-di-gioco/references/sistema-di-gioco.md`.
 
 ## Indice
 - Come si leggono le forme

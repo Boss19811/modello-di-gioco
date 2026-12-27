@@ -1,6 +1,6 @@
 # Analisi della partita e adattamento all'avversario
 
-> Versione italiana da leggere di `skills/modello-di-gioco-4231/references/analisi-partita-e-avversario.md`.
+> Versione italiana da leggere di `skills/modello-di-gioco/references/analisi-partita-e-avversario.md`.
 
 ## Indice
 - Che cosa fa questo modulo
@@ -15,7 +15,7 @@
 ## Che cosa fa questo modulo
 
 L'allenatore incolla pochi dati sull'ultima partita e sul prossimo avversario. La skill li
-trasforma in una settimana correttiva: un problema da risolvere, la soluzione dell'1-4-2-3-1
+trasforma in una settimana correttiva: un problema da risolvere, la soluzione del modello
 che lo risolve e i giorni in cui si allena.
 
 - **Il modello non cambia da una partita all'altra.** Cambiano solo i dettagli del piano:
@@ -85,11 +85,11 @@ permette; il resto diventa "da osservare in partita".
 
 ## Dal sintomo alla soluzione
 
-Le soluzioni vengono dai contenuti del modello già presenti nella skill (`sistema-4231.md`,
+Le soluzioni vengono dai contenuti del modello già presenti nella skill (`sistema-di-gioco.md`,
 `principi.md`). I giorni sono scritti per la partita di domenica: G+2 martedì, G+3 mercoledì
 (settimana da 5 sedute), G+4 giovedì, G-2 venerdì, G-1 sabato.
 
-| Sintomo nell'input | Prima cosa da verificare | Soluzione nell'1-4-2-3-1 | Dove nella settimana |
+| Sintomo nell'input | Prima cosa da verificare | Soluzione nel modello | Dove nella settimana |
 |---|---|---|---|
 | Palle perse nel nostro terzo contro due punte che pressano | Il portiere fa l'uomo in più? I mediani si muovono prima della pressione? | 2+4: portiere e centrali fanno il 3 contro 2; i mediani aspettano dietro le loro punte e partono quando il portiere guarda il centrale | G+2 situazione semplice se è l'errore più alto; G+4 situazione di uscita contro due punte; G-2 tempi tra portiere e centrale |
 | Palle perse nel nostro terzo contro tre giocatori in pressione | Costruiamo ancora con due dietro? | 3+2 con un mediano tra i centrali, oppure il terzino lontano stretto accanto a loro; portiere poco abile con i piedi: palla lunga e seconda palla | G+4 situazione contro tre; G-2 i tempi del mediano che scende |
@@ -133,7 +133,7 @@ Le soluzioni vengono dai contenuti del modello già presenti nella skill (`siste
 ## Assenze, caratteristiche dei giocatori e rotazione (adattamento della skill)
 
 > Il libro dà il principio "si cambia il compito, non il principio" e la tabella di adattamento è in
-> `sistema-4231.md`. I casi qui sotto lo applicano all'input della partita: sono un adattamento
+> `sistema-di-gioco.md`. I casi qui sotto lo applicano all'input della partita: sono un adattamento
 > costruito da questa skill. Dillo quando li usi.
 
 | Assenza o caratteristica | Effetto sul piano |

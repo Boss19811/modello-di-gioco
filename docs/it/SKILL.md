@@ -1,22 +1,24 @@
-# Modello di gioco 1-4-2-3-1 – versione italiana di SKILL.md
+# Il modello di gioco – versione italiana di SKILL.md
 
 > **Da leggere.** Questa è la traduzione italiana di
-> [`skills/modello-di-gioco-4231/SKILL.md`](../../skills/modello-di-gioco-4231/SKILL.md).
+> [`skills/modello-di-gioco/SKILL.md`](../../skills/modello-di-gioco/SKILL.md).
 > La skill che gli agenti caricano è quella in inglese: per installarla copia la cartella
-> `skills/modello-di-gioco-4231/`, non questa. La skill risponde comunque nella lingua
+> `skills/modello-di-gioco/`, non questa. La skill risponde comunque nella lingua
 > dell'utente.
 
 Intestazione (frontmatter) della skill originale:
 
 ```yaml
-name: modello-di-gioco-4231
-description: Assistente per allenatori di calcio basato su un modello di gioco 1-4-2-3-1 posizionale. Progetta esercitazioni situazionali, singole sedute e microcicli a 2, 3 o 5 sedute (con la doppia e con la partita infrasettimanale), dai dilettanti ai professionisti, spiega i principi tattici con un linguaggio comune e preciso, usa i codici ruolo standard, trasforma pochi dati dell'ultima partita e del prossimo avversario in una settimana correttiva e in contromosse e disegna ogni esercitazione su una lavagna tattica (SVG statico più una lavagna HTML interattiva che anima palla e movimenti); si attiva anche con richieste in italiano (allenamento, seduta, esercitazione, settimana tipo, microciclo, modello di gioco, lavagna tattica, analisi partita, avversario). (Il testo originale è in inglese.)
+name: modello-di-gioco
+description: Assistente per allenatori di calcio che aiuta a costruire e allenare il modello di gioco della squadra, partendo da un 1-4-2-3-1 posizionale. Progetta esercitazioni situazionali, sedute e microcicli a 2, 3 o 5 sedute (anche con la partita infrasettimanale), dai dilettanti ai professionisti, spiega i principi tattici con un linguaggio comune e preciso, usa i codici ruolo standard, trasforma pochi dati dell'ultima partita e del prossimo avversario in una settimana correttiva e in contromosse e disegna ogni esercitazione su una lavagna tattica (SVG statico più una lavagna HTML interattiva che anima palla e movimenti); si attiva anche con richieste in italiano (allenamento, seduta, esercitazione, settimana tipo, microciclo, modello di gioco, lavagna tattica, analisi partita, avversario). (Il testo originale è in inglese.)
 license: CC-BY-NC-ND-4.0
 compatibility: Le lavagne tattiche richiedono Python 3 (solo libreria standard) e il permesso di scrivere file; schede, sedute e settimane funzionano anche senza. (Testo originale in inglese.)
 ```
 
-Questa skill aiuta gli allenatori a programmare e spiegare l'allenamento di un
-**1-4-2-3-1 posizionale**. Si basa sulla metodologia del libro in uscita di Andrea Bussone
+Questa skill aiuta gli allenatori a costruire, spiegare e allenare il loro **modello di gioco**:
+come la squadra vuole giocare nei quattro momenti della partita. Il modello parte da un
+1-4-2-3-1 posizionale; con un altro modulo i principi restano e le forme si adattano
+(sezione 9). Si basa sulla metodologia del libro in uscita di Andrea Bussone
 *Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio, dalla Terza Categoria ai professionisti*.
 È pensata per chi allena prime squadre, dalla Terza Categoria ai professionisti, e settori
 giovanili. Dilettanti e giovanili fanno di solito 2 o 3 allenamenti a settimana, i
@@ -59,6 +61,7 @@ predefiniti e **li dichiara in una riga in cima alla risposta**.
 | Categoria | Prima squadra dilettanti, giocatori adulti che lavorano di giorno |
 | Sedute | Dilettanti e giovanili: 3 a settimana (martedì, giovedì, venerdì). Professionisti: 5 a settimana con la doppia il mercoledì. Partita la domenica |
 | Momento | Attacco organizzato: uscita dal basso |
+| Modulo | Quello indicato dall'utente. Se non ne indica uno: 1-4-2-3-1. Non lo chiede: lo dichiara nella riga delle ipotesi |
 | Avversario | Pressione alta con due punte, 4-4-2 |
 | Rosa e campo | 20 giocatori di movimento + 2 portieri, campo regolamentare di circa 105 × 68 m |
 
@@ -78,7 +81,7 @@ Carica solo quello che serve.
 
 | Richiesta | File |
 |---|---|
-| Forme, trasformazioni, compiti dei ruoli, 1-3-5-2 | `references/sistema-4231.md` |
+| Forme, trasformazioni, compiti dei ruoli, 1-3-5-2 | `references/sistema-di-gioco.md` |
 | Indicazioni ai giocatori, vocabolario, domande | `references/linguaggio-comune.md` |
 | Principi, segnali di pressione, preventiva, riaggressione | `references/principi.md` |
 | Progettare o adattare un'esercitazione, leve, scheda | `references/progettazione-esercitazioni.md` |

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tactical board generator for the modello-di-gioco-4231 skill.
+"""Tactical board generator for the modello-di-gioco skill.
 
 Reads a JSON board description and writes a self-contained SVG file
 (opens in any browser, VS Code, Cursor, GitHub). Standard library only.

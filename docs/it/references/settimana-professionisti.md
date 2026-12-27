@@ -1,6 +1,6 @@
 # La settimana a 5 sedute, la doppia del mercoledì e le squadre professionistiche
 
-> Versione italiana da leggere di `skills/modello-di-gioco-4231/references/settimana-professionisti.md`.
+> Versione italiana da leggere di `skills/modello-di-gioco/references/settimana-professionisti.md`.
 
 Notazione: **G** è il giorno della gara (domenica); G+2 è il secondo giorno dopo, G-1 la vigilia.
 Nelle risposte in inglese si scrive MD+2, MD-1.

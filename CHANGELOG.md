@@ -1,7 +1,23 @@
 # Changelog
 
-All notable changes to the `modello-di-gioco-4231` skill. Versions follow
+All notable changes to the `modello-di-gioco` skill (called `modello-di-gioco-4231` up to
+version 1.6.8). Versions follow
 [semantic versioning](https://semver.org/): a new minor version adds features, a patch fixes.
+
+## [2.0.0] - 2026-12-27
+
+### Changed
+- New name: the skill, its folder and the repository are now `modello-di-gioco`. The old GitHub
+  address leads to the new one. An installed copy with the old name keeps working but does not
+  update by itself: remove it and install this one, so that the two do not overlap.
+- The skill, the README, the guides, the web page and the images now talk about the team's game
+  model. The method still starts from a positional 1-4-2-3-1 and says so where a coach needs it.
+- `references/sistema-4231.md` is now `references/sistema-di-gioco.md`; the packs for ChatGPT and
+  Gemini are `modello-di-gioco-chatgpt.zip` and `modello-di-gioco-gemini.zip`.
+
+### Added
+- Formation in the default values: the one the coach names; if none is named, 1-4-2-3-1, stated in
+  the assumptions line. The principles, the drills and the week have not changed.
 
 ## [1.6.8] - 2026-12-27
 

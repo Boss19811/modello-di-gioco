@@ -1,6 +1,6 @@
 # Lavagna tattica
 
-> Versione italiana da leggere di `skills/modello-di-gioco-4231/references/lavagna-tattica.md`.
+> Versione italiana da leggere di `skills/modello-di-gioco/references/lavagna-tattica.md`.
 
 La skill può disegnare ogni esercitazione o principio su una lavagna tattica (campo, zone,
 porte, giocatori, palla, frecce). L'agente scrive una breve descrizione in JSON e lancia lo
