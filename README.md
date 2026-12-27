@@ -36,13 +36,13 @@ A free **Agent Skill** that turns your AI assistant (claude.ai, Claude Code, Git
 Cursor and other agents) into a training assistant built around a **positional 1-4-2-3-1
 game model**.
 
-It is made for coaches of amateur first teams, from the lowest regional divisions
-(Italian Terza Categoria) up to Serie D, and for youth coaches: people who usually have
-**two or three sessions a week**, little time and real players with jobs. It also serves
-**professional teams** (Serie C, B, A) that train **five times a week with a double session**.
+It is made for coaches of first teams, **from the lowest regional divisions (Italian Terza
+Categoria) to the professionals**, and for youth coaches. Amateur and youth teams usually have
+**two or three sessions a week**; professional teams (Serie C, B, A) train **five times a week
+with a double session**. The model and the method stay the same: the week changes.
 
 The methodology comes from the forthcoming book by UEFA A coach Andrea Bussone,
-*The Game Model. Building, Training and Testing Your Team's Identity in Amateur Football*.
+*The Game Model. Building, Training and Testing Your Team's Identity, from Amateur to Professional Football*.
 
 ### What the skill does
 
@@ -376,14 +376,13 @@ Una **Agent Skill** gratuita che trasforma il tuo assistente di intelligenza art
 (claude.ai, Claude Code, GitHub Copilot, Cursor e altri agenti) in un assistente per
 l'allenamento costruito su un **modello di gioco 1-4-2-3-1 posizionale**.
 
-È pensata per chi allena prime squadre dilettanti, **dalla Terza Categoria alla Serie D**, e
-per chi lavora nel **settore giovanile**: allenatori che di solito hanno **due o tre sedute a
-settimana**, poco tempo e giocatori che vengono al campo dopo il lavoro. Serve anche alle
-**squadre professionistiche** (Serie C, B, A) che si allenano **cinque volte a settimana con la
-doppia**.
+È pensata per chi allena prime squadre, **dalla Terza Categoria ai professionisti**, e per chi
+lavora nel **settore giovanile**. Dilettanti e giovanili hanno di solito **due o tre sedute a
+settimana**; le squadre professionistiche (Serie C, B, A) si allenano **cinque volte a settimana
+con la doppia**. Il modello e il metodo restano gli stessi: cambia la settimana.
 
 La metodologia è tratta dal libro in uscita dell'allenatore UEFA A Andrea Bussone,
-*Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio dilettantistico*.
+*Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio, dalla Terza Categoria ai professionisti*.
 
 ### Cosa fa la skill
 

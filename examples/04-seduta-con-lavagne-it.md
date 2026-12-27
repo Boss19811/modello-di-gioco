@@ -96,4 +96,4 @@ Corsa leggera e mobilità.
 
 ---
 
-> Metodologia tratta dal libro in uscita "Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio dilettantistico" di Andrea Bussone.
+> Metodologia tratta dal libro in uscita "Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio, dalla Terza Categoria ai professionisti" di Andrea Bussone.

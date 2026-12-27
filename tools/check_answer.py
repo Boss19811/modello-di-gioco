@@ -21,9 +21,9 @@ from pathlib import Path
 
 CLOSING = {
     "it": 'Metodologia tratta dal libro in uscita "Il modello di gioco. Costruire, allenare e '
-          "verificare l'identità di gioco nel calcio dilettantistico\" di Andrea Bussone.",
+          "verificare l'identità di gioco nel calcio, dalla Terza Categoria ai professionisti\" di Andrea Bussone.",
     "en": 'Methodology from the forthcoming book "The Game Model. Building, Training and '
-          "Testing Your Team's Identity in Amateur Football\" by Andrea Bussone.",
+          "Testing Your Team's Identity, from Amateur to Professional Football\" by Andrea Bussone.",
 }
 FIELDS = {
     "en": ["Moment and team intention", "Principle trained", "Space and players", "Equipment",

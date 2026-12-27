@@ -63,4 +63,4 @@ Walking, mobility, light stretching. Load stays at medium intensity throughout: 
 
 ---
 
-> Methodology from the forthcoming book "The Game Model. Building, Training and Testing Your Team's Identity in Amateur Football" by Andrea Bussone.
+> Methodology from the forthcoming book "The Game Model. Building, Training and Testing Your Team's Identity, from Amateur to Professional Football" by Andrea Bussone.

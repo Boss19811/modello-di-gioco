@@ -3,6 +3,17 @@
 All notable changes to the `modello-di-gioco-4231` skill. Versions follow
 [semantic versioning](https://semver.org/): a new minor version adds features, a patch fixes.
 
+## [1.6.8] - 2026-12-27
+
+### Changed
+- New subtitle of the book, in both languages: "Building, Training and Testing Your Team's
+  Identity, from Amateur to Professional Football" / «Costruire, allenare e verificare l'identità
+  di gioco nel calcio, dalla Terza Categoria ai professionisti». Updated in the closing line, the
+  boards, the examples, the images and the demo video, the Italian copy and the ChatGPT and Gemini
+  packs.
+- Who the skill is for: first teams from the lowest regional divisions to the professionals, and
+  youth teams. The model and the method stay the same, the week changes. No drill has changed.
+
 ## [1.6.7] - 2026-12-26
 
 ### Fixed
