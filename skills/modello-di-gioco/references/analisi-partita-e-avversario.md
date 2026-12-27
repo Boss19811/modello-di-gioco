@@ -53,7 +53,8 @@ Corridors and sides are always seen from our attacking direction: "left wing" is
    moment and a zone. If that cannot be done, ask one question or take the most likely reading
    and say which one.
 2. **Ask little.** With at least two facts about our match or one about the opponent, do not
-   ask: state the assumptions in one line. With less, ask at most 3 questions in one message.
+   ask, except for our formation if it is missing: state the other assumptions in one line. With
+   less, ask at most 3 questions in one message.
 3. **One problem per week.** Pick the **highest error**: the one that cost goals or came back
    most often, in the moment that hurts most. At most one secondary problem, and only as a
    Friday detail or a lever in Thursday's drills.

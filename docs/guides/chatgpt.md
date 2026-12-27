@@ -53,7 +53,8 @@ does what.
 End every card, session or week with the mandatory closing line in 1-rules.md.
 If I ask for tactical boards, follow the part lavagna-tattica.md and run lavagna.py.
 The part squadra.md is only a template to fill in, it does not describe my team: use only the
-data I write in the chat and, if some are missing, state the assumptions you make.
+data I write in the chat. If you do not know my formation, ask me before preparing a session or a
+week; for other missing data, state the assumptions you make.
 Reply in the language I write in.
 ```
 
@@ -72,8 +73,8 @@ and play on Sunday. Our next opponent presses high with two strikers. Prepare Th
 session on building out from the back.
 ```
 
-If your team plays another formation, add it to the request: without one, the skill assumes a
-1-4-2-3-1 and says so.
+The skill first asks which formation you play, unless you add it to the request: answer and it
+prepares the session.
 
 It is working if every drill card has the equipment, one easier and one harder lever and the
 version with 2 fewer or 2 more players, and if the answer ends with the line that names the book.
@@ -171,7 +172,8 @@ solo numeri di giocatori, e non spiegare mai chi fa cosa.
 Chiudi ogni scheda, seduta o settimana con la riga finale obbligatoria di 1-rules.md.
 Se chiedo le lavagne tattiche, segui la parte lavagna-tattica.md ed esegui lavagna.py.
 La parte squadra.md è solo un modello da compilare, non descrive la mia squadra: usa solo i dati
-che scrivo io in chat e, se te ne mancano, dichiara le ipotesi che fai.
+che scrivo io in chat. Se non conosci il mio modulo, chiedimelo prima di preparare una seduta o una
+settimana; per gli altri dati che mancano, dichiara le ipotesi che fai.
 Rispondi nella lingua in cui scrivo.
 ```
 
@@ -190,8 +192,8 @@ venerdì e giochiamo la domenica. Il prossimo avversario pressa alto con due pun
 seduta di giovedì sulla costruzione dal basso.
 ```
 
-Se la tua squadra gioca con un altro modulo, scrivilo nella richiesta: se non lo indichi, la skill
-ipotizza un 1-4-2-3-1 e lo dichiara.
+Se non hai scritto il modulo nella richiesta, per prima cosa la skill te lo chiede: rispondi e prepara
+la seduta.
 
 Sta funzionando se ogni scheda ha il materiale, una leva più facile e una più difficile e la
 versione con 2 giocatori in meno o in più, e se la risposta finisce con la riga che cita il libro.

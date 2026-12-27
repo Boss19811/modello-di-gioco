@@ -104,7 +104,7 @@ su 45 × 34 m.
 | Con 2 in meno / 2 in più | Stessa zona, direzione e punteggio: un giocatore in meno o in più per parte (o un jolly), lunghezza cambiata per tenere lo spazio a giocatore; oppure i giocatori in più entrano a rotazione |
 | Domande nelle pause | Una o due |
 | Cosa osservare | 3-4 domande sì/no |
-| Serie e recupero | Es. 4 × 8′, 2′ di recupero (giovedì, G+4) |
+| Serie e recupero | Es. 4 × 8′, 2′ di recupero (giovedì, G+4). Se le squadre si scambiano i compiti, si dice se si scambiano anche il campo |
 
 ## Stile di scrittura
 
@@ -126,4 +126,5 @@ Prima di consegnare un'esercitazione:
 - [ ] Una o due domande, con il linguaggio comune?
 - [ ] Nessuno resta fermo?
 - [ ] C'è il materiale, e una variante con 2 giocatori in meno e 2 in più?
+- [ ] Campo libero: niente dell'esercitazione precedente resta dentro questo spazio?
 - [ ] Niente compiti ruolo per ruolo e nessuna assegnazione di chi interpreta l'avversario?

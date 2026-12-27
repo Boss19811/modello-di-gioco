@@ -56,7 +56,8 @@ Corsie e lati si leggono sempre nella nostra direzione d'attacco: "fascia sinist
    tradotti in un momento e in una zona. Se non si riesce, fai una domanda oppure scegli la
    lettura più probabile e dichiarala.
 2. **Chiedi poco.** Con almeno due dati sulla nostra partita o uno sull'avversario non chiedere
-   nulla: scrivi le ipotesi in una riga. Con meno, al massimo 3 domande in un solo messaggio.
+   nulla, tranne il nostro modulo se manca: scrivi le altre ipotesi in una riga. Con meno, al
+   massimo 3 domande in un solo messaggio.
 3. **Un problema a settimana.** Scegli l'**errore più alto**: quello che è costato gol o che è
    tornato più spesso, nel momento che fa più male. Al massimo un problema secondario, solo
    come dettaglio del venerdì o come leva nelle esercitazioni del giovedì.

@@ -7,6 +7,7 @@ Exit code 0 = no errors, 1 = at least one error. Standard library only.
 Save the agent's answer (a card, a session, a week) as a Markdown file and run this script.
 It checks what can be checked without judging the football:
 - the mandatory closing line is there, once;
+- in a session or week, the header names the formation;
 - every drill card has all its fields, in order (English or Italian names);
 - "Space and players" and "Rules and scoring" use numbers, not role codes;
 - each drill has a direction (goal, mini-goal or line) and one lever each way;
@@ -83,6 +84,11 @@ def check(path):
         tail = text[text.index(CLOSING[lang]):].strip()
         if len(tail) > len(CLOSING[lang]) + 5:
             warnings.append("closing line is not at the end of the answer")
+
+    if len(found_cards) > 1:  # a stand-alone drill needs no formation
+        top = text[:text.index(f"**{FIELDS[lang][0]}:**")]
+        if not re.search(r"\*\*(Formation|Modulo):\*\* (\d(-\d){2,5}|not given|non indicato)", top):
+            errors.append("formation missing in the header")
 
     low = text.lower()
     for pat in VAGUE:

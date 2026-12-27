@@ -3,7 +3,8 @@
 Generated with the `modello-di-gioco` skill (version 1.0.0) on 15 December 2026,
 from the prompt below. The output is reproduced as the agent wrote it,
 except for the v1.6.0 card format: each card now also has the Equipment and "With 2 fewer / 2 more"
-lines, and the themed match gives only the shape and rules of each side.
+lines, and the themed match gives only the shape and rules of each side. Since version 2.0.1 the
+header also states the formation.
 
 **Prompt**
 
@@ -15,7 +16,7 @@ lines, and the themed match gives only the shape and rules of each side.
 
 # Thursday session: receiving facing forward behind a 4-4-2 mid block
 
-**Category:** Promozione (senior regional amateur) · **Day:** Thursday (MD+4) · **Dominant:** duration · **Total time on the pitch:** 85′
+**Category:** Promozione (senior regional amateur) · **Formation:** 1-4-2-3-1 · **Day:** Thursday (MD+4) · **Dominant:** duration · **Total time on the pitch:** 85′
 **Principle of the day:** whoever plays between the lines scans before receiving and receives half-turned (key principle 3). If the receiver is marked or facing his own goal, the third player is the way forward.
 **Team intention:** use the space behind their midfield line, with a team-mate receiving there facing forward, before choosing the flank. A cross from deep is the last option, not the first.
 

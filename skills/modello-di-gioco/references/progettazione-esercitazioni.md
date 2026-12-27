@@ -109,7 +109,7 @@ the method, not a law. Example: 5 v 5, goalkeepers included, on 45 × 34 m.
 | With 2 fewer / 2 more | Same zone, direction and scoring: one player fewer or more per side (or a neutral), length changed to keep the space per player; or the extra players rotate in |
 | Questions for the breaks | One or two |
 | What to observe | 3-4 yes/no questions |
-| Series and rest | E.g. 4 × 8′, 2′ rest (Thursday, MD+4) |
+| Series and rest | E.g. 4 × 8′, 2′ rest (Thursday, MD+4). If the sides swap tasks, say whether they also swap ends |
 
 ## Writing style
 
@@ -131,4 +131,5 @@ Before delivering a drill, check:
 - [ ] One or two questions, in the shared language?
 - [ ] Nobody standing idle?
 - [ ] Equipment listed, and a variant for 2 fewer and 2 more players?
+- [ ] Pitch cleared: does nothing from the previous drill stay inside this space?
 - [ ] No role-by-role instructions and no assignment of who plays the opponent?

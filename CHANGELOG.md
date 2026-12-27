@@ -4,6 +4,27 @@ All notable changes to the `modello-di-gioco` skill (called `modello-di-gioco-42
 version 1.6.8). Versions follow
 [semantic versioning](https://semver.org/): a new minor version adds features, a patch fixes.
 
+## [2.0.1] - 2026-12-27
+
+### Changed
+- The skill no longer assumes a 1-4-2-3-1 when the coach does not name a formation: it asks before
+  preparing a session, a week or a principle board. A single drill needs no formation. If the coach
+  wants no questions, it works with numbers, zones and lines only.
+- The header of sessions and weeks names the formation, and the assumptions line also opens every
+  file the skill delivers (PDF, page).
+
+### Fixed
+- A session says what to move or take off the pitch between two drills, and whether the sides also
+  swap ends when they swap tasks.
+- The README links to the claude.ai steps opened with the first step hidden under the top bar.
+
+### Added
+- `tools/check_answer.py` checks that the header names the formation; new behaviour test
+  `it-modulo-non-indicato`.
+
+### Removed
+- The copies of the ChatGPT and Gemini packs under the old name in `docs/guides/`.
+
 ## [2.0.0] - 2026-12-27
 
 ### Changed

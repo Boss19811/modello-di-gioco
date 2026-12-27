@@ -1,5 +1,5 @@
 ---
-description: '"Procedi": uses the defaults and states them in one line'
+description: '"Procedi": no questions wanted, so defaults are stated and no formation is assumed'
 tags: [week, it]
 max_turns: 20
 allowed_tools: [Read, Glob, Grep, Skill]

@@ -62,8 +62,9 @@ The methodology comes from the forthcoming book by UEFA A coach Andrea Bussone,
   how to count the rest defence.
 - **Speaks a precise coaching language**: no "move!" or "more intensity", but which space,
   who and when.
-- **Asks at most 4 questions** before planning (category, sessions per week, moment of the
-  game, opponent or pressure). Say "proceed" and it uses sensible defaults and states them.
+- **Asks at most 4 questions** before planning (formation, category, sessions per week, moment of the
+  game, opponent or pressure). Say "proceed" and it asks only for the formation, if missing; for
+  the rest it uses sensible defaults and states them.
 - **Remembers your team** if you keep an optional `squadra.md` file (category, training
   days, pitch, equipment, usual numbers): fewer questions every time. Template in
   [`assets/squadra.md`](skills/modello-di-gioco/assets/squadra.md).
@@ -127,9 +128,9 @@ modello-di-gioco/
 └─ .github/                        Checks at every push, release on every tag, issue templates
 ```
 
-### Installation
-
 <a id="install-claude-ai"></a>
+
+### Installation
 
 #### claude.ai (web and desktop app): no programming needed
 
@@ -226,7 +227,7 @@ Notes:
 
 ### Ready-made prompts
 
-Add your formation if you want: without one, the skill assumes a 1-4-2-3-1 and says so.
+Add your formation: without one, the skill asks for it before planning a session or a week.
 
 **1. A situational session**
 
@@ -310,7 +311,7 @@ and pushing a tag such as `v2.0.0` publishes a release with the claude.ai zip.
 fields, numbers instead of role codes, a goal or line in every drill, levers, the 2 fewer /
 2 more line, 3-4 observation questions, no vague cues.
 
-**Behaviour tests**: `evals/` holds 14 test requests in English and Italian for
+**Behaviour tests**: `evals/` holds 15 test requests in English and Italian for
 [`claude plugin eval`](https://code.claude.com/docs/en/plugin-evals) (they use your Claude
 plan). Run `claude plugin eval . --ablation none --runs 1` from the repository folder; the
 board test also needs `--allow-tools Write "Bash(python3 *)"`.
@@ -409,8 +410,9 @@ La metodologia è tratta dal libro in uscita dell'allenatore UEFA A Andrea Busso
   pressione e il conteggio della preventiva.
 - **Parla un linguaggio comune e preciso**: niente «muoviti» o «più intensità», ma quale
   spazio, chi e quando.
-- **Fa al massimo 4 domande** prima di programmare (categoria, sedute a settimana, momento
-  della partita, avversario o pressione). Se scrivi «procedi», usa valori predefiniti e li dichiara.
+- **Fa al massimo 4 domande** prima di programmare (modulo, categoria, sedute a settimana, momento
+  della partita, avversario o pressione). Se scrivi «procedi», chiede solo il modulo, se
+  manca; per il resto usa valori predefiniti e li dichiara.
 - **Si ricorda della tua squadra** se tieni un file facoltativo `squadra.md` (categoria, giorni
   di allenamento, campo, materiale, numeri abituali): meno domande ogni volta. Modello in
   [`assets/squadra.md`](skills/modello-di-gioco/assets/squadra.md).
@@ -437,9 +439,9 @@ La metodologia è tratta dal libro in uscita dell'allenatore UEFA A Andrea Busso
 La versione italiana della skill e dei file di riferimento, da leggere, è in
 [`docs/it/`](docs/it/SKILL.md).
 
-### Installazione
-
 <a id="installa-claude-ai"></a>
+
+### Installazione
 
 #### claude.ai (web e app desktop): non serve programmare
 
@@ -532,7 +534,7 @@ Note:
 
 ### Prompt pronti
 
-Se vuoi, aggiungi il tuo modulo: se non lo indichi, la skill ipotizza un 1-4-2-3-1 e lo dichiara.
+Aggiungi il tuo modulo: se manca, la skill te lo chiede prima di preparare una seduta o una settimana.
 
 **1. Una seduta situazionale**
 
@@ -613,7 +615,7 @@ per claude.ai.
 della scheda, numeri al posto dei codici ruolo, una porta o una linea in ogni esercitazione,
 leve, riga con 2 in meno / 2 in più, 3-4 domande da osservare, niente indicazioni vaghe.
 
-**Test di comportamento**: `evals/` contiene 14 richieste di prova in italiano e inglese per
+**Test di comportamento**: `evals/` contiene 15 richieste di prova in italiano e inglese per
 [`claude plugin eval`](https://code.claude.com/docs/en/plugin-evals) (usano il tuo piano Claude).
 Lancia `claude plugin eval . --ablation none --runs 1` dalla cartella del repository; il test
 delle lavagne richiede anche `--allow-tools Write "Bash(python3 *)"`. Anche lo script delle lavagne controlla da solo ogni lavagna e avvisa

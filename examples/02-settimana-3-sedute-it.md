@@ -6,7 +6,8 @@ tranne il formato delle schede della versione 1.6.0: ogni scheda ha anche le rig
 «Con 2 in meno / 2 in più», e la partita a tema dà solo schieramento e regole di ciascuna squadra.
 Con la versione 1.6.3 gli spazi delle partite brevi e del blocco di tensione sono saliti a circa
 150 m² a giocatore. Con la versione 1.6.6 la preventiva contro tre attaccanti alti è il 3+2, con il
-4+2 come alternativa.
+4+2 come alternativa. Con la versione 2.0.1
+l'intestazione indica anche il modulo.
 
 **Prompt**
 
@@ -18,7 +19,7 @@ Con la versione 1.6.3 gli spazi delle partite brevi e del blocco di tensione son
 
 # Settimana tipo – Transizione difensiva: preventiva contata contro 2 punte + esterno alto
 
-**Categoria:** Eccellenza (prima squadra dilettanti) · **Sedute:** 3 (martedì, giovedì, venerdì) · **Gara:** domenica
+**Categoria:** Eccellenza (prima squadra dilettanti) · **Modulo:** 1-4-2-3-1 · **Sedute:** 3 (martedì, giovedì, venerdì) · **Gara:** domenica
 **Principio della settimana:** *La preventiva si prepara mentre attacchiamo* (principio 6), con il conteggio deciso in settimana sul prossimo avversario.
 **Momento del ciclo:** transizione difensiva. Lo scegliamo per i due gol presi su palla persa nella loro metà campo e per l'avversario, non per il calendario.
 

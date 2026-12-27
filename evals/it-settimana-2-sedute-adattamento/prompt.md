@@ -4,4 +4,4 @@ tags: [week, it]
 max_turns: 20
 allowed_tools: [Read, Glob, Grep, Skill]
 ---
-Alleno in Terza Categoria, ci alleniamo solo martedì e giovedì e giochiamo la domenica. Preparami la settimana. Niente lavagne.
+Alleno in Terza Categoria con l'1-4-4-2, ci alleniamo solo martedì e giovedì e giochiamo la domenica. Preparami la settimana. Niente lavagne.

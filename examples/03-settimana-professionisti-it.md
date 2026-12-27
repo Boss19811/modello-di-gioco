@@ -4,7 +4,8 @@ Generato con la skill `modello-di-gioco` (versione 1.1.0) il 15 dicembre 2026,
 dal prompt qui sotto. L'output è riportato così come l'ha scritto l'agente,
 tranne il formato delle schede della versione 1.6.0: ogni scheda ha anche le righe «Materiale» e
 «Con 2 in meno / 2 in più», e la partita a tema dà solo schieramento e regole di ciascuna squadra.
-Con la versione 1.6.3 gli spazi del mercoledì sono saliti a circa 150 m² a giocatore.
+Con la versione 1.6.3 gli spazi del mercoledì sono saliti a circa 150 m² a giocatore. Con la versione 2.0.1
+l'intestazione indica anche il modulo.
 
 **Prompt**
 
@@ -16,7 +17,7 @@ Con la versione 1.6.3 gli spazi del mercoledì sono saliti a circa 150 m² a gio
 
 # Settimana: il pressing parte sul segnale (1-4-2-3-1, Serie C)
 
-**Categoria:** Serie C (professionisti) · **Sedute:** 5, con la doppia il mercoledì · **Partita:** domenica · **Principio della settimana:** il pressing forte parte su un segnale, non sempre, e solo con la squadra corta · **Momento del ciclo:** difesa organizzata (scelto dall'errore di domenica: il ciclo previsto slitta di una settimana).
+**Categoria:** Serie C (professionisti) · **Modulo:** 1-4-2-3-1 · **Sedute:** 5, con la doppia il mercoledì · **Partita:** domenica · **Principio della settimana:** il pressing forte parte su un segnale, non sempre, e solo con la squadra corta · **Momento del ciclo:** difesa organizzata (scelto dall'errore di domenica: il ciclo previsto slitta di una settimana).
 
 Presupposti: rosa di 20 giocatori di movimento + 2 portieri, campo di circa 105 × 68 m.
 

@@ -9,7 +9,8 @@ delle lavagne sono stati resi cliccabili. Le lavagne sono in [`lavagne/`](lavagn
 salvataggio in PNG). [`lavagne/index.html`](lavagne/index.html) raccoglie le tre lavagne in una
 pagina da stampare (aggiunta con la versione 1.4.0).
 Con la versione 1.6.0 le schede hanno anche le righe «Materiale» e «Con 2 in meno / 2 in più», e
-la partita a tema dà solo schieramento e regole di ciascuna squadra.
+la partita a tema dà solo schieramento e regole di ciascuna squadra. Con la versione 2.0.1
+l'intestazione indica anche il modulo.
 
 Prompt:
 
@@ -28,7 +29,7 @@ e una lavagna che mostri come ci disponiamo in costruzione.
 
 # Giovedì (G+4): uscire dal basso contro il pressing a due punte
 
-**Categoria:** Eccellenza, prima squadra dilettanti · **Giorno:** giovedì, G+4 (partita domenica) · **Dominante:** durata · **Tempo sul campo:** 85′ · **Principio del giorno:** costruzione 2+4, il portiere è l'uomo in più: aspetta che la loro punta si impegni, poi gioca il compagno libero.
+**Categoria:** Eccellenza, prima squadra dilettanti · **Modulo:** 1-4-2-3-1 · **Giorno:** giovedì, G+4 (partita domenica) · **Dominante:** durata · **Tempo sul campo:** 85′ · **Principio del giorno:** costruzione 2+4, il portiere è l'uomo in più: aspetta che la loro punta si impegni, poi gioca il compagno libero.
 
 **Ipotesi:** rosa di 20 giocatori di movimento + 2 portieri, campo regolamentare di circa 105 × 68 m, avversario schierato a 4-4-2 con pressing alto delle due punte.
 

@@ -10,6 +10,7 @@ Questo è il mio squadra.md:
 - Giorno della partita: domenica
 - Campo: 100 × 62 m, sintetico
 - Giocatori di solito presenti: 18 di movimento + 2 portieri
+- Il nostro sistema: 1-4-2-3-1
 - Materiale: 25 palloni, 2 porte mobili, 4 porticine da 3 m, 40 coni
 
 Preparami la seduta del giovedì per uscire dal pressing a due punte. Niente lavagne.

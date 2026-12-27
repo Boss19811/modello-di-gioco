@@ -10,7 +10,6 @@ instructions that need them. SKILL.md is in the main folder of the zip, as Gemin
 Every edit must match exactly once: if SKILL.md changes, this script stops and says where.
 """
 import re
-import shutil
 import sys
 import zipfile
 from pathlib import Path
@@ -60,6 +59,4 @@ with zipfile.ZipFile(PACK, "w", zipfile.ZIP_DEFLATED) as z:
         info.compress_type = zipfile.ZIP_DEFLATED
         info.external_attr = 0o644 << 16
         z.writestr(info, content.encode("utf-8"))
-# Until the links on andreabussone.com use the new name: the same file under the old one.
-shutil.copyfile(PACK, PACK.with_name("modello-4231-gemini.zip"))
 print(f"{PACK.relative_to(ROOT)}: version {version}, {len(files)} files")

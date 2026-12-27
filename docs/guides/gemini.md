@@ -43,8 +43,8 @@ and play on Sunday. Our next opponent presses high with two strikers. Prepare Th
 session on building out from the back.
 ```
 
-If your team plays another formation, add it to the request: without one, the skill assumes a
-1-4-2-3-1 and says so.
+The skill first asks which formation you play, unless you add it to the request: answer and it
+prepares the session.
 
 The skill is working if every drill card has the equipment, one easier and one harder lever and
 the version with 2 fewer or 2 more players, and if the answer ends with the line that names the
@@ -116,8 +116,8 @@ venerdì e giochiamo la domenica. Il prossimo avversario pressa alto con due pun
 seduta di giovedì sulla costruzione dal basso.
 ```
 
-Se la tua squadra gioca con un altro modulo, scrivilo nella richiesta: se non lo indichi, la skill
-ipotizza un 1-4-2-3-1 e lo dichiara.
+Se non hai scritto il modulo nella richiesta, per prima cosa la skill te lo chiede: rispondi e prepara
+la seduta.
 
 La skill sta funzionando se ogni scheda ha il materiale, una leva più facile e una più difficile e
 la versione con 2 giocatori in meno o in più, e se la risposta finisce con la riga che cita il libro.

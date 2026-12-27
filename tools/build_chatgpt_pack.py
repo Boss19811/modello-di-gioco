@@ -9,7 +9,6 @@ Standard library only. See docs/guides/chatgpt.md for how coaches use the files.
 lavagna.py    the tactical board script, unchanged
 """
 import re
-import shutil
 import zipfile
 from pathlib import Path
 
@@ -57,6 +56,4 @@ with zipfile.ZipFile(PACK, "w", zipfile.ZIP_DEFLATED) as z:
         info.compress_type = zipfile.ZIP_DEFLATED
         info.external_attr = 0o644 << 16
         z.writestr(info, text.encode("utf-8"))
-# Until the links on andreabussone.com use the new name: the same file under the old one.
-shutil.copyfile(PACK, PACK.with_name("modello-4231-chatgpt.zip"))
 print(f"{PACK.relative_to(ROOT)}: version {version}, {len(files)} files")

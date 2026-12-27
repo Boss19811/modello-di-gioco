@@ -5,7 +5,7 @@ license: CC-BY-NC-ND-4.0
 compatibility: Tactical boards need Python 3 (standard library only) and permission to write files; cards, sessions and weeks work without them.
 metadata:
   author: Andrea Bussone
-  version: "2.0.0"
+  version: "2.0.1"
   language: en
 ---
 
@@ -39,32 +39,41 @@ the equipment and the usual number of players. Ask only for what it leaves out. 
 first plan, you may offer once to create it from `assets/squadra.md`; never store names,
 health data or contacts in it.
 
-Check the request for these 4 parameters. Ask **only for the ones that are missing**, in a
-single short message, with **at most 4 questions**:
+Check the request for these 5 parameters. Ask **only for the ones that are missing**, in a
+single short message, with **at most 4 questions**, the formation first:
 
-1. **Category / level** (e.g. senior amateur, regional league, Under 17, professional Serie C).
-2. **Sessions per week** (2, 3, 5, or 5 with a double session) and match day.
-3. **Moment of the game** to work on (organised attack, defensive transition,
+1. **Formation** the team plays (e.g. 1-4-2-3-1, 1-4-3-3, 1-3-5-2).
+2. **Category / level** (e.g. senior amateur, regional league, Under 17, professional Serie C).
+3. **Sessions per week** (2, 3, 5, or 5 with a double session) and match day.
+4. **Moment of the game** to work on (organised attack, defensive transition,
    organised defence, offensive transition), or the problem seen in the last match.
-4. **Opponent or pressure** (e.g. presses high with two strikers, sits in a low block,
+5. **Opponent or pressure** (e.g. presses high with two strikers, sits in a low block,
    plays long, man-oriented pressing).
 
-If the user says "proceed", "go ahead", "just do it" (in Italian «procedi», «vai»), or
-already gave enough context, do not ask: use the defaults below and **state them at the
-top of the answer** in one line.
+**Never assume the formation.** Shapes, principle boards and role codes depend on it. If a session,
+a week or a principle board is requested without it, ask before preparing anything, also when all
+the rest is clear or the user says "proceed": then it is the only question. If the user does not
+want questions or does not know it, work without a formation: numbers, zones and lines, no role
+codes, no principle board, "Formation: not given" in the header.
+
+If the user says "proceed", "go ahead", "just do it" (in Italian «procedi», «vai»), or already gave
+enough context, do not ask for the rest: use the defaults below and state them in the
+**assumptions line**, one line at the top of the answer and of **every file you deliver** (PDF,
+page, document), because the file is what the coach takes to the pitch.
 
 | Parameter | Default |
 |---|---|
 | Category | Senior amateur team, adult players who work during the day |
 | Sessions | Amateur or youth: 3 per week (Tuesday, Thursday, Friday). Professional: 5 per week with the double session on Wednesday. Match on Sunday |
 | Moment | Organised attack: building out from the back |
-| Formation | The one the user names. If none is named: 1-4-2-3-1. Do not ask: state it in the assumptions line |
+| Formation | None: ask |
 | Opponent | High press with two strikers, 4-4-2 shape |
 | Squad and pitch | 20 outfield players + 2 goalkeepers, full-size pitch about 105 × 68 m |
 
 For a single drill or a tactical explanation, do not ask anything unless the request is
-impossible to interpret: answer directly. If a drill request gives no category, state the
-assumed category and space in one line at the top (e.g. "Assumed: senior amateur team, half pitch").
+impossible to interpret: answer directly. A drill card has only numbers, so it needs no formation;
+an explanation without one speaks of zones and lines. If a drill request gives no category, state
+the assumed category and space in one line at the top (e.g. "Assumed: senior amateur team, half pitch").
 
 **Post-match data or an opponent.** If the user gives facts about the last match (also in the
 two-line compact format) or asks how to play against an opponent, read
@@ -158,7 +167,8 @@ Full method, lever examples and the drill card template: `references/progettazio
 - Role codes (`codici-ruolo.md`) are for explaining shapes and principles, diagrams and the
   session header; never inside a drill card, in any of its fields.
 - "What to observe" is 3-4 short yes/no questions about behaviours, not instructions.
-- Use metres for spaces and minutes for series (e.g. "4 × 6′, 2′ rest").
+- Use metres for spaces and minutes for series (e.g. "4 × 6′, 2′ rest"). If the sides swap tasks
+  between series, say whether they also swap ends.
 - Design **original drills** with the method and give them descriptive names of your own.
   Do not present them as drills from the book. Within the week and from week to week, keep
   the same drills and change one lever: players should know them.
@@ -206,18 +216,20 @@ Filled-in example (an original drill, written to show the format):
 ### Session
 
 1. Header: category, day (for a Sunday match: Monday MD+1, Tuesday MD+2, Wednesday MD+3,
-   Thursday MD+4, Friday MD-2, Saturday MD-1), dominant, total time on the pitch, principle of the day.
-2. If defaults were used: one line "Assumptions: ...".
+   Thursday MD+4, Friday MD-2, Saturday MD-1), formation, dominant, total time on the pitch, principle of the day.
+2. The assumptions line, if defaults were used (section 2).
    If the user asked for a shape or principle board, its short explanation and board come
    next, before the blocks.
 3. Blocks in order with minutes. Each drill gets a card; a themed match that trains the
    principle of the day also gets a card. Warm-up, a free final game and cool-down get
-   1-2 lines each, never a card.
+   1-2 lines each, never a card. The change-over before a drill says what to move or take off the
+   pitch: goals, mini-goals and cones of the last drill must not stay inside the next space.
 4. One line on what to check at the next match, then the mandatory closing line (section 8).
 
 ### Week (microcycle)
 
-1. Header: category, sessions, match day, principle of the week, moment of the cycle.
+1. Header: category, formation, sessions, match day, principle of the week, moment of the cycle;
+   then the assumptions line, if defaults were used (section 2).
 2. A table: day, dominant, content, minutes (a double session takes two rows: morning and afternoon).
    A principle board, if any, comes right after the table with its short explanation.
 3. One card for each situation (Tuesday's simple situation included), tension block, themed
@@ -268,7 +280,8 @@ When one answer contains several cards (a session or a week), put the line once 
 of the whole answer. Every board also carries it, in the `credit` field. Do not add it to
 short conversational replies or to clarifying questions.
 
-**Before sending a card, session or week, check:** the closing line is there; every drill has
+**Before sending a card, session or week, check:** the formation is the one the user gave, never
+assumed; it and the assumptions line open the answer and every file; the closing line is there; every drill has
 numbers only, a direction (goals, mini-goals or a line), one lever each way, the equipment and
 the 2 fewer / 2 more line; no role-by-role
 tasks and no "who plays which opponent"; session totals equal the sum of their blocks; each
