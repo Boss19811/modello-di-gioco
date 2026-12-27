@@ -16,7 +16,9 @@ autonomi:
   Un selettore dà a ogni squadra il colore dei suoi fratini (rosso, blu, giallo fluo, verde,
   bianco, arancio, nero); una squadra che nella legenda ha il nome di un colore («Squadra blu»)
   prende il nuovo nome, e la lavagna avvisa se si sceglie rosso con verde, che molti giocatori
-  non distinguono. Non serve la connessione.
+  non distinguono. Non serve la connessione. Pubblicata dentro un'altra pagina (es. un
+  artifact di claude.ai), i pulsanti per salvare e stampare sono bloccati: la lavagna li nasconde e
+  dice di scaricare il file.
 
 Per una seduta o una settimana lo script scrive anche `lavagne/index.html`: tutte le lavagne
 della risposta in una sola pagina, in ordine, pronte da stampare e portare al campo.

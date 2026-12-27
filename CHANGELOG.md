@@ -4,6 +4,13 @@ All notable changes to the `modello-di-gioco` skill (called `modello-di-gioco-42
 version 1.6.8). Versions follow
 [semantic versioning](https://semver.org/): a new minor version adds features, a patch fixes.
 
+## [2.0.2] - 2026-12-27
+
+### Fixed
+- Interactive board: opened inside another page (a claude.ai artifact, a chat preview), the save and
+  print buttons did nothing. There the board now hides them and says to download the file and open
+  it in the browser. In a file opened directly nothing changes.
+
 ## [2.0.1] - 2026-12-27
 
 ### Changed

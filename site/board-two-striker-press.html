@@ -23,7 +23,7 @@
 <body>
 <div class="bar"><button id="b-play">▶ Play the example</button><button id="b-step">⏭ One step</button><button id="b-undo">↶ Undo</button><button id="b-reset">↺ Starting positions</button><button id="b-arrows">Arrows on/off</button><button id="b-png">⬇ Save PNG</button><button id="b-svg">⬇ Save SVG</button><button id="b-print">🖨 Print</button></div>
 <div class="bar bibs"><span>Bibs:</span><label><span class="selname" data-team="A">Building up (10)</span> <select data-team="A"><option value="">board colour</option><option value="red">Red</option><option value="blue">Blue</option><option value="yellow">Fluo yellow</option><option value="green">Green</option><option value="white">White</option><option value="orange">Orange</option><option value="black">Black</option></select></label><label><span class="selname" data-team="B">Pressing (10)</span> <select data-team="B"><option value="">board colour</option><option value="red">Red</option><option value="blue">Blue</option><option value="yellow">Fluo yellow</option><option value="green">Green</option><option value="white">White</option><option value="orange">Orange</option><option value="black">Black</option></select></label><span id="cb-warn" style="display:none">Red against green: about 1 man in 12 cannot tell these colours apart well. Yellow and blue are safer.</span><span id="same-warn" style="display:none">Two teams have the same colour.</span></div>
-<div class="hint">Drag the players to move them. “Play the example” animates the ball and the runs; “One step” shows one pass at a time, to explain it to the team.</div>
+<div class="hint">Drag the players to move them. “Play the example” animates the ball and the runs; “One step” shows one pass at a time, to explain it to the team.<span id="save-note" style="display:none"> To save or print the board, download the file and open it in your browser.</span></div>
 <div id="board">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-30.0 -58.0 830.0 884.0" width="830" height="884" font-family="Helvetica, Arial, sans-serif" role="img">
 <title>Out of a two-striker press</title>
@@ -421,6 +421,14 @@
   document.getElementById('b-arrows').onclick = toggleArrows;
   document.getElementById('b-png').onclick = savePng;
   document.getElementById('b-svg').onclick = saveSvg;
+  // Inside another page (a claude.ai artifact, a chat preview) saving and printing are blocked,
+  // with no message: show how to do it instead of three buttons that do nothing.
+  if (window.self !== window.top) {
+    ['b-png', 'b-svg', 'b-print'].forEach(function (id) {
+      document.getElementById(id).style.display = 'none';
+    });
+    document.getElementById('save-note').style.display = '';
+  }
 })();
 </script>
 </body>

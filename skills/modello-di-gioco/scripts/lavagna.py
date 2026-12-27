@@ -417,6 +417,7 @@ UI = {
            "arrows": "Frecce sì/no", "png": "⬇ Salva PNG", "svg": "⬇ Salva SVG", "print": "🖨 Stampa",
            "hint": "Trascina i giocatori per spostarli. «Guarda l'esempio» anima palla e movimenti; "
                    "«Un passo» mostra un passaggio alla volta, per spiegarlo alla squadra.",
+           "framed": "Per salvare o stampare la lavagna, scarica il file e aprilo nel browser.",
            "open": "Apri la lavagna interattiva", "sheet": "Lavagne"},
     "en": {"play": "▶ Play the example", "step": "⏭ One step", "reset": "↺ Starting positions",
            "undo": "↶ Undo", "bibs": "Bibs", "orig": "board colour",
@@ -431,6 +432,7 @@ UI = {
            "arrows": "Arrows on/off", "png": "⬇ Save PNG", "svg": "⬇ Save SVG", "print": "🖨 Print",
            "hint": "Drag the players to move them. \u201cPlay the example\u201d animates the ball and "
                    "the runs; \u201cOne step\u201d shows one pass at a time, to explain it to the team.",
+           "framed": "To save or print the board, download the file and open it in your browser.",
            "open": "Open the interactive board", "sheet": "Boards"},
 }
 
@@ -932,6 +934,14 @@ HTML_JS = r"""
   document.getElementById('b-arrows').onclick = toggleArrows;
   document.getElementById('b-png').onclick = savePng;
   document.getElementById('b-svg').onclick = saveSvg;
+  // Inside another page (a claude.ai artifact, a chat preview) saving and printing are blocked,
+  // with no message: show how to do it instead of three buttons that do nothing.
+  if (window.self !== window.top) {
+    ['b-png', 'b-svg', 'b-print'].forEach(function (id) {
+      document.getElementById(id).style.display = 'none';
+    });
+    document.getElementById('save-note').style.display = '';
+  }
 })();
 """
 
@@ -990,7 +1000,7 @@ def render_html(spec, svg, name):
 <body>
 <div class="bar">{btn}</div>
 {bibs_bar}
-<div class="hint">{escape(ui["hint"])}</div>
+<div class="hint">{escape(ui["hint"])}<span id="save-note" style="display:none"> {escape(ui["framed"])}</span></div>
 <div id="board">
 {svg_inline}
 </div>

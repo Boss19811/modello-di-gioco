@@ -12,7 +12,8 @@ ball, arrows). The agent writes a small JSON description and runs the bundled sc
   and phones. A selector gives each team the colour of its bibs (red, blue, fluo yellow, green,
   white, orange, black); a team named after a colour in the legend ("Blue team") takes the new
   name, and the board warns against red with green, which many players cannot tell apart.
-  No internet connection needed.
+  No internet connection needed. Published inside another page (e.g. a claude.ai artifact), the
+  save and print buttons are blocked, so the board hides them and says to download the file.
 
 For a session or a week, the script also writes `lavagne/index.html`: every board of the
 answer on one page, in order, ready to print and take to the pitch.
