@@ -126,4 +126,4 @@ La divisione della doppia (palestra al mattino, tensione in campo al pomeriggio)
 
 ---
 
-> Metodologia tratta dal libro in uscita "Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio, dalla Terza Categoria ai professionisti" di Andrea Bussone.
+> Metodologia tratta dal libro in uscita "Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio, dalla Terza Categoria alla Serie D" di Andrea Bussone.

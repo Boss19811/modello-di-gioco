@@ -18,7 +18,7 @@ Dominanti (tensione, durata, velocità), metri quadri a giocatore e regole gener
 
 ## Per chi è
 
-Squadre professionistiche (Serie C, B, A) e ogni club che si allena almeno cinque volte a
+Squadre di Serie D, squadre professionistiche (Serie C, B, A) e ogni club che si allena almeno cinque volte a
 settimana. Modello, linguaggio e metodo di progettazione non cambiano; cambia il tempo a
 disposizione, che permette di dare a ogni dominante il suo giorno.
 

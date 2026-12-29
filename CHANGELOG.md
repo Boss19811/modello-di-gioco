@@ -4,6 +4,19 @@ All notable changes to the `modello-di-gioco` skill (called `modello-di-gioco-42
 version 1.6.8). Versions follow
 [semantic versioning](https://semver.org/): a new minor version adds features, a patch fixes.
 
+## [2.0.3] - 2026-12-29
+
+### Changed
+- New subtitle of the book, in both languages: "Building, Training and Testing Your Team's
+  Identity, from the Ninth to the Fourth Tier of Italian Football" / «Costruire, allenare e
+  verificare l'identità di gioco nel calcio, dalla Terza Categoria alla Serie D». Updated in the
+  closing line, the boards, the examples, the images, the demo video, the Italian copy and the
+  ChatGPT and Gemini packs.
+- Who the skill is for: first teams from Terza Categoria to Serie D, and youth teams. The week for
+  professional teams stays available on request.
+- Default week for a Serie D team: five days, Tuesday to Saturday, with the double session on
+  Wednesday (before: three sessions). No drill has changed.
+
 ## [2.0.2] - 2026-12-27
 
 ### Fixed

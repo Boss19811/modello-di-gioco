@@ -41,21 +41,21 @@ Cursor and other agents) into an assistant that helps you build and train your t
 The method starts from a positional 1-4-2-3-1. If your team plays another formation, say so in the
 request: the principles and the language stay, the shapes are adapted.
 
-It is made for coaches of first teams, **from the lowest regional divisions (Italian Terza
-Categoria) to the professionals**, and for youth coaches. Amateur and youth teams usually have
-**two or three sessions a week**; professional teams (Serie C, B, A) train **five times a week
-with a double session**. The model and the method stay the same: the week changes.
+It is made for coaches of first teams, **from the ninth to the fourth tier (in Italy, from Terza
+Categoria to Serie D)**, and for youth coaches. Regional and youth teams usually have
+**two or three sessions a week**; a Serie D team can train **five days a week, with a double
+session on Wednesday**. The model and the method stay the same: the week changes.
 
 The methodology comes from the forthcoming book by UEFA A coach Andrea Bussone,
-*The Game Model. Building, Training and Testing Your Team's Identity, from Amateur to Professional Football*.
+*The Game Model. Building, Training and Testing Your Team's Identity, from the Ninth to the Fourth Tier of Italian Football*.
 
 ### What the skill does
 
 - **Designs situational drills**: "situation first, then questions", with the six levers
   (space, number of players, goals and mini-goals, scoring rules, time, restart of play).
   Every card lists the **equipment** to set up and a variant for **2 players fewer or 2 more**.
-- **Builds single sessions and weekly microcycles** with 2 or 3 sessions (amateurs) or
-  5 sessions with the Wednesday double session (professionals), plus the Monday-on-the-pitch
+- **Builds single sessions and weekly microcycles** with 2 or 3 sessions or a
+  5-day week with the Wednesday double session (Serie D and above), plus the Monday-on-the-pitch
   variant and the week with a midweek match, organised by dominant: tension, duration, speed.
 - **Explains the model**: 2+4 / 3+2 build-up, 2-3-5 / 2-2-6 attack, 4-4-2 / 4-5-1 defence,
   the 1-3-5-2 alternative, the 10 key principles, complementary pairs, pressing triggers and
@@ -254,7 +254,7 @@ The Italian version of this prompt, with the formation added, was used for
 [`examples/02-settimana-3-sedute-it.md`](examples/02-settimana-3-sedute-it.md): the skill
 answers in the language of the prompt.
 
-**3. A professional week: 5 sessions with the Wednesday double**
+**3. A professional team's week: 5 sessions with the Wednesday double**
 
 ```text
 I coach a Serie C team. We train five times a week, with a double session
@@ -389,21 +389,21 @@ vuoi giocare con la palla, senza palla e quando la palla cambia padrone.
 Il metodo parte da un 1-4-2-3-1 posizionale. Se la tua squadra gioca con un altro modulo, scrivilo
 nella richiesta: i principi e il linguaggio restano, le forme si adattano.
 
-È pensata per chi allena prime squadre, **dalla Terza Categoria ai professionisti**, e per chi
-lavora nel **settore giovanile**. Dilettanti e giovanili hanno di solito **due o tre sedute a
-settimana**; le squadre professionistiche (Serie C, B, A) si allenano **cinque volte a settimana
-con la doppia**. Il modello e il metodo restano gli stessi: cambia la settimana.
+È pensata per chi allena prime squadre, **dalla Terza Categoria alla Serie D**, e per chi
+lavora nel **settore giovanile**. Squadre regionali e giovanili hanno di solito **due o tre sedute a
+settimana**; in Serie D ci si può allenare **cinque giorni a settimana, con la doppia il
+mercoledì**. Il modello e il metodo restano gli stessi: cambia la settimana.
 
 La metodologia è tratta dal libro in uscita dell'allenatore UEFA A Andrea Bussone,
-*Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio, dalla Terza Categoria ai professionisti*.
+*Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio, dalla Terza Categoria alla Serie D*.
 
 ### Cosa fa la skill
 
 - **Progetta esercitazioni situazionali**: «prima la situazione, poi le domande», con le sei
   leve (spazio, numero di giocatori, porte e porticine, regole del punto, tempo, ripresa del gioco).
   Ogni scheda indica il **materiale** da preparare e una variante con **2 giocatori in meno o in più**.
-- **Costruisce sedute e microcicli** a 2 o 3 sedute (dilettanti) o a 5 sedute con la doppia
-  del mercoledì (professionisti), più la variante con il lunedì in campo e la settimana con la
+- **Costruisce sedute e microcicli** a 2 o 3 sedute o a 5 giorni con la doppia
+  del mercoledì (dalla Serie D in su), più la variante con il lunedì in campo e la settimana con la
   partita infrasettimanale, organizzati per dominante: tensione, durata, velocità.
 - **Spiega il modello**: 2+4 / 3+2 in costruzione, 2-3-5 / 2-2-6 in attacco, 4-4-2 / 4-5-1 in
   difesa, l'alternativa 1-3-5-2, i 10 principi chiave, le coppie complementari, i segnali di
