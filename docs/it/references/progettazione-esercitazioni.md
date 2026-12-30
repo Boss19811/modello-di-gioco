@@ -42,9 +42,10 @@ Note:
 ## Le regole di ogni esercitazione
 
 - **Sempre tutti e quattro i momenti**: semplificare serve a ripetere, non a interrompere; quando cambia il possesso si continua (anche chi difende ha un obiettivo da attaccare).
-- **Sempre porte, porticine o una linea da superare.** Niente possessi o torelli senza
-  direzione, nemmeno come attivazione: senza un obiettivo si passa per tenere la palla, non
-  per farla avanzare.
+- **Porte, porticine o una linea da superare in ogni esercitazione che allena un principio.**
+  Senza un obiettivo si passa per tenere la palla, non per farla avanzare. Torelli e possessi
+  senza porte si usano solo in attivazione, a inizio seduta, fino a 10′, cominciando piano e
+  meglio con una direzione. Non hanno una scheda.
 - **Spazi della partita**: l'esercitazione si svolge nella zona del campo in cui la situazione
   avviene in partita, così contiene le stesse informazioni (distanze, angoli, linee).
 - **Tutti attivi**: chi esce a rotazione ha un compito in campo o a lato. Negli esercizi di

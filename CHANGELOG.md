@@ -6,7 +6,13 @@ version 1.6.8). Versions follow
 
 ## [Unreleased]
 
+## [2.0.4] - 2026-12-30
+
 ### Changed
+- Rondos and keep-ball without goals: allowed only as activation, at the start of the session,
+  for up to 10′, preferably with a direction; never to train a principle. Before, they were
+  excluded even as a warm-up. Same rule as in the book, updated in English, in Italian and in the
+  ChatGPT and Gemini packs.
 - ChatGPT and Gemini guides (English and Italian): menu names and upload steps aligned with the
   official help pages checked on 29 December 2026. The skill itself is unchanged.
 
