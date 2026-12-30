@@ -18,7 +18,8 @@ sidebar, then the **Skills** tab.
 project, two sessions and the tactical boards. After the test we emptied the example team in
 `2-method.md`, which ChatGPT had taken for the real one, gave the skill its new name and took the
 formation out of the instructions and the request. Way A follows OpenAI's help pages and has
-not been tested yet. The English button names may differ slightly: if something is not as described,
+not been tested yet. The steps of way B were checked again on 29 December 2026 against OpenAI's
+guide, which does not name the button for uploading files: that name comes from our test. The English button names may differ slightly: if something is not as described,
 [tell us](https://github.com/Boss19811/modello-di-gioco/issues/new/choose).
 
 ### Way A: upload the skill
@@ -40,8 +41,8 @@ not been tested yet. The English button names may differ slightly: if something 
 3. In the project open the **Sources** tab, click **Add source** → **Upload file** and choose the
    three files together. **Check that the three names appear in the list.** If the list stays
    empty, drag the files onto that page.
-4. Click the project's **•••** menu → **Project settings** → **Instructions** → **Edit**, paste this
-   and click **Save**:
+4. Open the project's **•••** menu, at the top right, then **Project settings**. In the
+   **Instructions** field (click **Edit** if you need to) paste this and click **Save**:
 
 ```text
 You are my football coaching assistant: you help me build and train my team's game model.
@@ -137,7 +138,9 @@ laterale, poi la scheda **Skill**.
 italiano: il progetto, due sedute e le lavagne tattiche. Dopo la prova abbiamo svuotato la
 squadra di esempio in `2-method.md`, che ChatGPT aveva preso per quella vera, dato alla skill il nuovo
 nome e tolto il modulo dalle istruzioni e dalla richiesta. La strada A segue le
-pagine di aiuto di OpenAI e non è ancora stata provata. I nomi dei pulsanti possono cambiare: se qualcosa è diverso,
+pagine di aiuto di OpenAI e non è ancora stata provata. I passaggi della strada B sono stati
+ricontrollati il 29 dicembre 2026 sulla guida di OpenAI, che non dice come si chiama il pulsante per
+caricare i file: quel nome viene dalla nostra prova. I nomi dei pulsanti possono cambiare: se qualcosa è diverso,
 [segnalacelo](https://github.com/Boss19811/modello-di-gioco/issues/new/choose).
 
 ### Strada A: carica la skill
@@ -159,8 +162,8 @@ pagine di aiuto di OpenAI e non è ancora stata provata. I nomi dei pulsanti pos
 3. Nel progetto apri la scheda **Fonti**, clicca **Aggiungi fonte** → **Carica file** e scegli i tre
    file insieme. **Controlla che i tre nomi compaiano nell'elenco.** Se l'elenco resta vuoto,
    trascina i file su quella pagina.
-4. Clicca il menu **•••** del progetto → **Impostazioni progetto** → **Istruzioni** → **Modifica**,
-   incolla questo e clicca **Salva**:
+4. Apri il menu **•••** del progetto, in alto a destra, poi **Impostazioni del progetto**. Nel campo
+   **Istruzioni** (se serve, clicca **Modifica**) incolla questo e clicca **Salva**:
 
 ```text
 Sei il mio assistente: mi aiuti a costruire e allenare il modello di gioco della mia squadra di calcio.

@@ -4,6 +4,12 @@ All notable changes to the `modello-di-gioco` skill (called `modello-di-gioco-42
 version 1.6.8). Versions follow
 [semantic versioning](https://semver.org/): a new minor version adds features, a patch fixes.
 
+## [Unreleased]
+
+### Changed
+- ChatGPT and Gemini guides (English and Italian): menu names and upload steps aligned with the
+  official help pages checked on 29 December 2026. The skill itself is unchanged.
+
 ## [2.0.3] - 2026-12-29
 
 ### Changed
