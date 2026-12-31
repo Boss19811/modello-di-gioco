@@ -117,7 +117,7 @@ La divisione della doppia (palestra al mattino, tensione in campo al pomeriggio)
 - **Palle inattive di sabato:** quelle della settimana, a ritmo basso. Ognuna finisce con una transizione.
 
 ## Carico
-- **Chi ha giocato più di 60′:** martedì fa solo la prima metà dei giochi brevi, poi mobilità e defaticamento.
+- **Chi ha giocato almeno 60′:** martedì fa solo la prima metà dei giochi brevi, poi mobilità e defaticamento.
 - **Chi ha giocato poco o niente:** martedì fa compensazione con una partita medio-grande con porte e i quattro momenti (da 6 c 6 a 8 c 8, secondo i numeri), più una breve serie di azioni massimali con recupero completo.
 - **Ogni seduta:** si registrano RPE e minuti. Mercoledì pomeriggio chi supera la soglia RPE del mattino fissata dallo staff fa metà delle serie della card 1. Se il calendario o lo stato della rosa lo chiedono, la mattina diventa solo prevenzione e il pomeriggio di tensione resta.
 - **Sabato:** niente sprint massimali. Le poche azioni quasi massimali della settimana restano al venerdì.

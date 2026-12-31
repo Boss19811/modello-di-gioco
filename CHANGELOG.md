@@ -6,6 +6,15 @@ version 1.6.8). Versions follow
 
 ## [Unreleased]
 
+## [2.0.5] - 2026-12-31
+
+### Changed
+- Load rules: the threshold is now "at least 60′" played (before: more than 60′), so a player with
+  exactly 60′ counts among those who recover. Same rule as in the book, updated in English, in
+  Italian, in the examples and in the ChatGPT and Gemini packs.
+- Bib colours: "about 1 man in 12" with colour-vision deficiency now says "in Europe", because the
+  share differs between populations. Updated in the text and in the warning of the interactive board.
+
 ## [2.0.4] - 2026-12-30
 
 ### Changed

@@ -116,7 +116,7 @@ Le soluzioni vengono dai contenuti del modello già presenti nella skill (`siste
 
 | Giorno | Che cosa entra | Come |
 |---|---|---|
-| Martedì (G+2) | La nostra ultima partita, non il prossimo avversario | Clip video sull'errore più alto; lo stesso errore come situazione semplice con poca opposizione; le solite regole per chi ha giocato più di 60′ |
+| Martedì (G+2) | La nostra ultima partita, non il prossimo avversario | Clip video sull'errore più alto; lo stesso errore come situazione semplice con poca opposizione; le solite regole per chi ha giocato almeno 60′ |
 | Mercoledì (G+3), settimana da 5 sedute | Il problema alla scala di reparto e piccolo gruppo | Pochi giocatori, circa 150 m² a testa; corregge il gioco, senza fermarlo |
 | Giovedì (G+4) | Il piano per tutta la squadra | Situazione della settimana nella zona in cui nasce il problema, poi una partita a tema in cui una squadra gioca con lo schieramento e il modo di pressare o di uscire del prossimo avversario |
 | Venerdì (G-2) | Dettagli di coppia e individuali | Poca opposizione, serie brevi; palle inattive tratte dall'input; piano gara 15-20′ |

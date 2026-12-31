@@ -67,7 +67,7 @@ fatica non è ancora passata. Prima di cominciare ogni giocatore indica come si 
 | FIFA 11+ | 20′ | — |
 | Giochi brevi | 15′ | 3 contro 3 o 4 contro 4 con porte, circa 150 m² a giocatore, serie brevi giocate sul serio, recuperi lunghi (2′30″-3′) |
 | Situazione semplice | 15′ | L'errore più alto della partita diventa una situazione del suo momento, con poca opposizione: un'intenzione individuale e il suo «come» (posizione, momento, direzione, velocità). Si toglie quando il campo è libero solo per un'ora: l'errore passa nel video e in una domanda durante le pause («Cosa volevi fare?») |
-| Blocco di tensione | 15′ | Circa 150 m² a giocatore (portieri compresi), sforzi brevi e intensi, recuperi lunghi. Chi ha giocato più di 60′ fa solo la prima metà, poi defaticamento e mobilità |
+| Blocco di tensione | 15′ | Circa 150 m² a giocatore (portieri compresi), sforzi brevi e intensi, recuperi lunghi. Chi ha giocato almeno 60′ fa solo la prima metà, poi defaticamento e mobilità |
 | Cambi di campo, acqua, spiegazioni | 10-15′ | Servono in ogni seduta: si mettono in programma |
 
 Da evitare: partitelle a tutto campo, esercitazioni nuove, carichi alti.
@@ -101,7 +101,7 @@ Da evitare: carichi alti, esercitazioni nuove, partitelle lunghe.
 
 ## Gestione del carico
 
-- **Ha giocato più di 60′**: il martedì metà blocco di tensione, poi defaticamento.
+- **Ha giocato almeno 60′**: il martedì metà blocco di tensione, poi defaticamento.
 - **Ha giocato poco o niente**: il martedì, subito dopo l'11+ e da fresco, una breve serie di
   azioni massimali con recupero completo; poi il blocco di tensione intero.
 - Se dalla scala RPE emerge un recupero incompleto, si riducono le serie o si salta il blocco.
@@ -166,7 +166,7 @@ dettagliati di ogni settimana sono nel libro.
 - Si chiede la categoria d'età. Sedute più corte, numeri e spazi adattati all'età, sempre con
   porte, direzione e i quattro momenti.
 - Niente carichi massimali né blocchi di tensione troppo lunghi; meglio forme giocate.
-- Regole di carico: «più di 60′» diventa «più di circa due terzi della partita»; chi ha
+- Regole di carico: «almeno 60′» diventa «più di circa due terzi della partita»; chi ha
   giocato poco riceve minuti in più di gioco, non azioni massimali.
 - Il fallo tattico non si insegna.
 - Per crescita, infortuni o rientro in campo si rimanda a personale qualificato.

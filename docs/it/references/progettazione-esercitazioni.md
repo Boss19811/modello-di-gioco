@@ -53,8 +53,8 @@ Note:
   avversario passivo). Nelle esercitazioni con le porticine i portieri lavorano con il
   preparatore o, se non c'è, fanno da jolly o servono i palloni.
 - **Si premia chi guarda prima di ricevere** nelle situazioni con ricezioni tra le linee.
-- **Casacche leggibili**: evitare rosso contro verde (circa un uomo su dodici distingue male i
-  colori); meglio combinazioni come giallo e blu.
+- **Casacche leggibili**: evitare rosso contro verde (in Europa circa un uomo su dodici
+  distingue male i colori); meglio combinazioni come giallo e blu.
 
 ## Sovraccarico, non comodità
 

@@ -84,7 +84,7 @@ Programma completo (corsa, forza, pliometria, equilibrio) con ritmo progressivo.
 **Materiale:** 2 porte grandi, 12 palloni intorno al campo, fratini 10 + 10.
 **Regole e punteggio:** Una squadra difende a 4-4-2 con pressing alto delle due punte sulla rimessa del portiere. Ogni ripresa del gioco nella propria metà campo riparte dal portiere. Gol = 1 punto (2 per chi pressa, se segna entro 10″ dal recupero); l'altra squadra prende 1 punto ogni volta che porta palla controllata oltre la metà campo partendo da una ripartenza del proprio portiere.
 **Leve:** più facile → chi pressa gioca in 9 (il decimo recupera i palloni e rientra alla serie dopo) | più difficile → per chi pressa, recupero nella metà campo dell'altra squadra = 1 punto
-**Con 2 in meno / 2 in più:** 2 in meno → P + 9 contro 9 + P su 96 × 68 m | 2 in più → nella seconda serie entrano al posto di 2 compagni che hanno giocato più di 60′ domenica.
+**Con 2 in meno / 2 in più:** 2 in meno → P + 9 contro 9 + P su 96 × 68 m | 2 in più → nella seconda serie entrano al posto di 2 compagni che hanno giocato almeno 60′ domenica.
 **Domande nelle pause:** «Quale spazio volevamo usare?» / «Cosa hai visto?»
 **Cosa osservare:** Il portiere riconosce quando siamo in superiorità e quando conviene il lancio lungo? Sul lancio lungo siamo in sei vicini per la seconda palla? Riceviamo dietro la loro prima linea con il corpo rivolto in avanti? Quando perdiamo palla siamo in 3+2 dietro la palla contro le loro due punte?
 **Serie e recupero:** 2 × 9′, 2′ di recupero

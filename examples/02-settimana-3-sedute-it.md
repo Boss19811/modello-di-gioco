@@ -80,7 +80,7 @@ Prima di iniziare, ogni giocatore dà il suo valore sulla scala dello sforzo per
 **Con 2 in meno / 2 in più:** 2 in meno → sul secondo campo 3 v 3 su 34 × 27 m | 2 in più → sul secondo campo 4 v 4 + 2 jolly su 44 × 35 m.
 **Domande nelle pause:** «Cosa hai visto quando abbiamo perso palla?» / «Quanti eravamo dietro la palla?»
 **Cosa osservare:** Mentre attacchiamo, ci sono 2 compagni dietro la palla contro il loro attaccante alto? Il più vicino attacca subito il portatore? Chi è dietro sta tra porta e attaccante, abbastanza vicino da anticipare?
-**Serie e recupero:** 4 × 1′30″, 2′30″ di recupero; 4 giocatori entrano a ogni serie. Chi ha giocato più di 60′ fa solo le prime 2 serie, poi defaticamento.
+**Serie e recupero:** 4 × 1′30″, 2′30″ di recupero; 4 giocatori entrano a ogni serie. Chi ha giocato almeno 60′ fa solo le prime 2 serie, poi defaticamento.
 
 ---
 
@@ -100,7 +100,7 @@ Intensità media e sforzi lunghi, niente sprint massimali. Non andare oltre 85�
 **Materiale:** 2 porte grandi, 20 palloni con l'allenatore a metà campo, fratini 10 + 9.
 **Regole e punteggio:** Ogni azione parte da un pallone dell'allenatore a noi nella loro metà campo. Loro difendono con un blocco di 6 e tengono 3 giocatori alti (2 punte + 1 esterno) che non rientrano sotto la metà campo. Il nostro gol vale 1, o 2 se arriva entro 8″ da un recupero nella loro metà. Il loro gol in ripartenza vale 2.
 **Leve:** più facile → i loro giocatori alti scendono da 3 a 2 | più difficile → il loro blocco sale da 6 a 7 (P + 10 v 10 + P): perdiamo più palloni.
-**Con 2 in meno / 2 in più:** 2 in meno → P + 9 v 8 + P su 96 × 68 m, sempre con 3 dei loro alti | 2 in più → nella terza serie entrano al posto di 2 compagni che hanno giocato più di 60′ domenica.
+**Con 2 in meno / 2 in più:** 2 in meno → P + 9 v 8 + P su 96 × 68 m, sempre con 3 dei loro alti | 2 in più → nella terza serie entrano al posto di 2 compagni che hanno giocato almeno 60′ domenica.
 **Domande nelle pause:** «Quanti eravamo dietro la palla quando l'abbiamo persa?» / «Chi doveva chiudere il centro?»
 **Cosa osservare:** Quando la palla entra nella loro metà, siamo 3+2 sotto la linea della palla, con i loro tre marcati? Il terzino tiene la velocità dell'esterno, o serve il 4+2? Sulla palla persa riaggrediamo solo con almeno 3 compagni entro 10 m dalla palla? Se la riaggressione fallisce, il mediano più vicino temporeggia e chiude il passaggio verticale?
 **Serie e recupero:** 4 × 8′, 2′ di recupero.
@@ -112,7 +112,7 @@ Intensità media e sforzi lunghi, niente sprint massimali. Non andare oltre 85�
 **Materiale:** 2 porte grandi, 12 palloni intorno al campo, fratini 10 + 10.
 **Regole e punteggio:** Partita vera con il fuorigioco. Loro giocano con 2 punte e un esterno che resta alto e non rientra. Se perdiamo palla nella loro metà e loro non arrivano al tiro entro 10″, prendiamo 1 punto. Il loro gol entro 10″ dal recupero vale 2.
 **Leve:** più facile → il loro esterno parte in linea con i loro centrocampisti (ripresa del gioco) | più difficile → dobbiamo tirare entro 15″ da quando superiamo la metà campo (tempo).
-**Con 2 in meno / 2 in più:** 2 in meno → P + 9 v 9 + P su 96 × 68 m | 2 in più → nella seconda serie entrano al posto di 2 compagni che hanno giocato più di 60′ domenica.
+**Con 2 in meno / 2 in più:** 2 in meno → P + 9 v 9 + P su 96 × 68 m | 2 in più → nella seconda serie entrano al posto di 2 compagni che hanno giocato almeno 60′ domenica.
 **Domande nelle pause:** «Quale spazio volevano usare?» / «Quanti eravamo dietro la palla?»
 **Cosa osservare:** Quando il loro esterno rientra, il mediano smette di marcare la punta e torna davanti alla difesa? Il terzino sul lato dell'esterno veloce resta tra lui e la porta? Il portiere accorcia fuori dall'area sui lanci in profondità?
 **Serie e recupero:** 2 × 9′, 2′ di recupero.
@@ -142,7 +142,7 @@ Intensità media e sforzi lunghi, niente sprint massimali. Non andare oltre 85�
 
 ## Gestione del carico
 
-- **Più di 60′ giocati domenica:** martedì solo metà del blocco di tensione (2 serie su 4), poi defaticamento e mobilità.
+- **Almeno 60′ giocati domenica:** martedì solo metà del blocco di tensione (2 serie su 4), poi defaticamento e mobilità.
 - **Pochi minuti o nessuno:** martedì, subito dopo il FIFA 11+ e da freschi, 4-6 azioni massimali su 15-20 m con recupero completo, poi il blocco di tensione intero.
 - **RPE alto o recupero dichiarato scarso:** meno serie o niente blocco di tensione.
 - I minuti indicati sono un punto di partenza, non un dogma.

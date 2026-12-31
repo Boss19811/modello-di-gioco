@@ -30,7 +30,7 @@ tre (mercoledì, giovedì, venerdì); lunedì e martedì servono al recupero, il
 | Giorno | Dominante | Minuti | Scala dei principi | Spazi e formato |
 |---|---|---|---|---|
 | Lunedì (G+1) | Riposo | — | — | Recupero a casa |
-| Martedì (G+2) | Recupero attivo (oltre 60′ giocati) / compensazione (gli altri) | 90-110′ | Si riparte dagli errori della gara | Giochi 3 contro 3 / 4 contro 4 da 1′30″-2′ circa, giocati sul serio; pause lunghe riempite con giochi leggeri con la palla (passaggi a coppie, calcio-tennis); campi medi. Chi ha giocato poco o niente: partita medio-grande con porte e quattro momenti, più una breve serie di azioni massimali con recupero completo |
+| Martedì (G+2) | Recupero attivo (almeno 60′ giocati) / compensazione (gli altri) | 90-110′ | Si riparte dagli errori della gara | Giochi 3 contro 3 / 4 contro 4 da 1′30″-2′ circa, giocati sul serio; pause lunghe riempite con giochi leggeri con la palla (passaggi a coppie, calcio-tennis); campi medi. Chi ha giocato poco o niente: partita medio-grande con porte e quattro momenti, più una breve serie di azioni massimali con recupero completo |
 | Mercoledì (G+3) | Tensione | Doppia: palestra la mattina, 75-85′ in campo il pomeriggio | Sottoprincipi di reparto e di piccolo gruppo, lasciati emergere dal gioco senza correggere; nella parte di acquisizione, il singolo | Pochi giocatori, circa 150 m² a testa |
 | Giovedì (G+4) | Durata | 115-120′ | Macroprincipi: tutta la squadra nei quattro momenti | Spazi grandi, tanti giocatori, 150-300 m² circa a giocatore |
 | Venerdì (G-2) | Velocità | ~60′ di lavoro effettivo | Sotto-sottoprincipi: dettagli di coppia e individuali | Campi medio-piccoli, pochi giocatori, opposizione leggera, recupero completo; azioni pulite su 15-20 m senza frenate né cambi di direzione |
@@ -75,7 +75,7 @@ Molte squadre professionistiche invertono i primi due giorni; dal mercoledì la 
 
 | Giorno | Contenuti |
 |---|---|
-| Lunedì (G+1) | **Oltre 60′ giocati**: recupero attivo di 45-60′, mobilità e giochi brevi a ritmo basso. **Poco o niente**: compensazione con una partita medio-grande con porte e quattro momenti, più una breve serie di azioni massimali con recupero completo, per avvicinarsi al carico della gara. **Tutti**: breve revisione della partita al mattino |
+| Lunedì (G+1) | **Almeno 60′ giocati**: recupero attivo di 45-60′, mobilità e giochi brevi a ritmo basso. **Poco o niente**: compensazione con una partita medio-grande con porte e quattro momenti, più una breve serie di azioni massimali con recupero completo, per avvicinarsi al carico della gara. **Tutti**: breve revisione della partita al mattino |
 | Martedì (G+2) | Libero: riposo attivo lontano dal campo (camminata o bici leggera, senza palla) |
 | Mercoledì-sabato | Come la settimana tipo (doppia il mercoledì) |
 

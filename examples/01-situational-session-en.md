@@ -50,7 +50,7 @@ Full programme, as on Tuesday.
 **Equipment:** 2 goals, 12 balls around the pitch, bibs 10 + 10.
 **Rules and scoring:** Normal match. One side defends in a 4-4-2 mid block. Our goal counts double if a team-mate received facing forward behind their midfield line during the action. Their goals count 1.
 **Levers:** easier → every restart for our side is from our GK, also after throw-ins and corners | harder → the double goal counts only if the shot comes within 10″ of the reception facing forward.
-**With 2 fewer / 2 more:** 2 fewer → GK + 9 v 9 + GK on 96 × 68 m | 2 more → in the second series they come in for two players who played more than 60′ on Sunday.
+**With 2 fewer / 2 more:** 2 fewer → GK + 9 v 9 + GK on 96 × 68 m | 2 more → in the second series they come in for two players who played at least 60′ on Sunday.
 **Questions for the breaks:** "Which space did we want to use?" / "What changed when they closed the inside?"
 **What to observe:** Do we try the pass behind their midfield line before going wide? Does the ball reach the receiver between the lines with a diagonal pass rather than a horizontal one? After a reception facing forward, do we accelerate instead of passing back? Do players arrive in the box at the moment of the cross rather than waiting in it?
 **Series and rest:** 2 × 9′, 2′ rest.

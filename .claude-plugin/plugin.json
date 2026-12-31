@@ -1,7 +1,7 @@
 {
   "name": "modello-di-gioco",
   "displayName": "The Game Model – Modello di gioco",
-  "version": "2.0.4",
+  "version": "2.0.5",
   "description": "Football coaching assistant to build and train your team's game model: situational drills, sessions, 2/3/5-session weeks, post-match corrective weeks and animated tactical boards. English and Italian.",
   "author": {
     "name": "Andrea Bussone",
