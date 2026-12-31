@@ -166,7 +166,7 @@ dettagliati di ogni settimana sono nel libro.
 - Si chiede la categoria d'età. Sedute più corte, numeri e spazi adattati all'età, sempre con
   porte, direzione e i quattro momenti.
 - Niente carichi massimali né blocchi di tensione troppo lunghi; meglio forme giocate.
-- Regole di carico: «almeno 60′» diventa «più di circa due terzi della partita»; chi ha
+- Regole di carico: «almeno 60′» diventa «almeno circa due terzi della partita»; chi ha
   giocato poco riceve minuti in più di gioco, non azioni massimali.
 - Il fallo tattico non si insegna.
 - Per crescita, infortuni o rientro in campo si rimanda a personale qualificato.

@@ -165,7 +165,7 @@ crosses the next one: approached with few players (tension), consolidated with t
 - Ask the age group. Shorten sessions and reduce numbers and spaces to the age, keeping
   goals, direction and the four moments.
 - Avoid maximal loads and tension blocks that are too long; prefer play-based formats.
-- Load rules: "played at least 60′" becomes "played more than about two-thirds of the match";
+- Load rules: "played at least 60′" becomes "played at least about two-thirds of the match";
   players who played little get extra play-based minutes, not maximal actions.
 - Do not teach the tactical foul.
 - For growth, injuries or return to play, refer to qualified staff.

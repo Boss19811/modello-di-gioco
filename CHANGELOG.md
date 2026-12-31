@@ -6,6 +6,13 @@ version 1.6.8). Versions follow
 
 ## [Unreleased]
 
+## [2.0.6] - 2026-12-31
+
+### Changed
+- Youth load rule: "at least about two-thirds of the match" played (before: more than about
+  two-thirds), in line with the "at least 60′" of version 2.0.5. Updated in English, in Italian and
+  in the ChatGPT and Gemini packs.
+
 ## [2.0.5] - 2026-12-31
 
 ### Changed
