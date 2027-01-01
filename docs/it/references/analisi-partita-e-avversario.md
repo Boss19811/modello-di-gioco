@@ -129,7 +129,7 @@ Le soluzioni vengono dai contenuti del modello già presenti nella skill (`siste
    e regole di una delle due squadre (es. "chi difende pressa con due punte in un 4-4-2 e parte su
    ogni retropassaggio"). Solo numeri: non scrivere mai chi imita quale avversario.
 6. **Che cosa verificare alla prossima partita**: due o tre domande sì/no legate all'errore più
-   alto (es. "Il portiere ha servito il centrale libero quando la loro punta si è sbilanciata?").
+   alto (es. "Il portiere ha servito il centrale libero quando la loro punta è uscita in pressione?").
 
 ## Assenze, caratteristiche dei giocatori e rotazione (adattamento della skill)
 

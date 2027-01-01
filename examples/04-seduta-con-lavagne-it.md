@@ -29,7 +29,7 @@ e una lavagna che mostri come ci disponiamo in costruzione.
 
 # Giovedì (G+4): uscire dal basso contro il pressing a due punte
 
-**Categoria:** Eccellenza, prima squadra dilettanti · **Modulo:** 1-4-2-3-1 · **Giorno:** giovedì, G+4 (partita domenica) · **Dominante:** durata · **Tempo sul campo:** 85′ · **Principio del giorno:** costruzione 2+4, il portiere è l'uomo in più: aspetta che la loro punta si impegni, poi gioca il compagno libero.
+**Categoria:** Eccellenza, prima squadra dilettanti · **Modulo:** 1-4-2-3-1 · **Giorno:** giovedì, G+4 (partita domenica) · **Dominante:** durata · **Tempo sul campo:** 85′ · **Principio del giorno:** costruzione 2+4, il portiere è l'uomo in più: aspetta che la loro punta esca in pressione, poi gioca il compagno libero.
 
 **Ipotesi:** rosa di 20 giocatori di movimento + 2 portieri, campo regolamentare di circa 105 × 68 m, avversario schierato a 4-4-2 con pressing alto delle due punte.
 
@@ -42,7 +42,7 @@ Contro due punte costruiamo **2+4, con il portiere come uomo in più**:
 - **MS e MD**: affiancati, **dietro le loro due punte**. Restano lì finché P non guarda il centrale, poi si smarcano fuori dall'ombra della punta. Uno assicura la costruzione, l'altro porta palla oltre la loro linea di centrocampo.
 - **TQ** dietro i loro centrocampisti, tra le linee; **AS e AD** larghi e alti per tenere bassi i loro terzini; **PC** fissa i loro centrali.
 
-**Sequenza sulla lavagna:** una loro punta esce su P → P aspetta che si impegni e gioca il centrale libero (1) → il centrale serve il mediano dietro la loro prima linea (2) → il mediano trova il TQ tra le linee (3). Il mediano dal lato della punta uscita occupa lo spazio che lei ha lasciato.
+**Sequenza sulla lavagna:** una loro punta esce in pressione su P → P la aspetta e gioca il centrale libero (1) → il centrale serve il mediano dietro la loro prima linea (2) → il mediano trova il TQ tra le linee (3). Il mediano dal lato della punta uscita occupa lo spazio che lei ha lasciato.
 Se non lasciano nessuno libero, niente forzature: lancio lungo e seconda palla, con sei giocatori vicini al centro.
 
 **Lavagna:** [lavagne/03-costruzione-2-4-contro-due-punte.svg](lavagne/03-costruzione-2-4-contro-due-punte.svg) · [lavagne/03-costruzione-2-4-contro-due-punte.html](lavagne/03-costruzione-2-4-contro-due-punte.html) (interattiva)
@@ -64,14 +64,14 @@ Programma completo (corsa, forza, pliometria, equilibrio) con ritmo progressivo.
 
 ### Fuori dalla pressione a due
 **Momento e intenzione di squadra:** attacco organizzato, costruzione dal basso: attirare le loro due punte e usare lo spazio dietro la loro prima linea.
-**Principio allenato:** costruzione 2+4 con il portiere uomo in più: aspetta che la punta si impegni, poi gioca il compagno libero; superata la prima linea, si accelera.
+**Principio allenato:** costruzione 2+4 con il portiere uomo in più: aspetta che la punta esca in pressione, poi gioca il compagno libero; superata la prima linea, si accelera.
 **Spazio e giocatori:** 70 × 68 m (dalla nostra linea di fondo a 17,5 m oltre la metà campo), P + 10 contro 10; i due portieri si alternano a ogni serie, chi riposa serve i palloni di ripartenza.
 **Materiale:** 1 porta grande, 6 coni per la linea dei 70 m, 15 palloni con il portiere a riposo, fratini 10 + 10.
 **Regole e punteggio:** Ogni azione riparte dal portiere, con chi difende schierato a 4-4-2 e libero di pressare alto. Meta (palla portata o ricevuta oltre la linea dei 70 m) = 1 punto; meta entro 10″ dal passaggio che supera le due punte di chi difende = 2 punti. Chi difende, quando recupera palla, attacca la porta grande: gol = 2 punti.
 **Leve:** più facile → 10 contro 9 (chi esce serve i palloni con il portiere a riposo) | più difficile → la meta da 2 punti vale solo entro 6″
 **Con 2 in meno / 2 in più:** 2 in meno → P + 9 contro 9 su 64 × 68 m | 2 in più → P + 11 contro 11 su 76 × 68 m.
 **Domande nelle pause:** «Chi era libero quando la loro punta è uscita?» / «Cosa è cambiato quando ti hanno pressato?»
-**Cosa osservare:** Il portiere passa solo dopo che la punta si è impegnata? I mediani restano dietro le due punte finché il portiere non guarda il centrale? Quando un avversario esce in pressione, un compagno si muove alle sue spalle in tempo? Superata la prima linea, acceleriamo?
+**Cosa osservare:** Il portiere passa solo dopo che la punta è uscita in pressione? I mediani restano dietro le due punte finché il portiere non guarda il centrale? Quando un avversario esce in pressione, un compagno si muove alle sue spalle in tempo? Superata la prima linea, acceleriamo?
 **Serie e recupero:** 4 × 8′, 2′ di recupero (38′, più 2′ per preparare il campo della partita a tema)
 **Lavagna:** [lavagne/01-fuori-dalla-pressione-a-due.svg](lavagne/01-fuori-dalla-pressione-a-due.svg) · [lavagne/01-fuori-dalla-pressione-a-due.html](lavagne/01-fuori-dalla-pressione-a-due.html) (interattiva)
 
@@ -93,7 +93,7 @@ Programma completo (corsa, forza, pliometria, equilibrio) con ritmo progressivo.
 ### 4. Defaticamento (5′)
 Corsa leggera e mobilità.
 
-**Domenica controlla:** quante rimesse del portiere contro il loro pressing arrivano con palla controllata oltre la loro prima linea, e quante volte il portiere passa prima che la punta si sia impegnata.
+**Domenica controlla:** quante rimesse del portiere contro il loro pressing arrivano con palla controllata oltre la loro prima linea, e quante volte il portiere passa prima che la punta sia uscita in pressione.
 
 ---
 

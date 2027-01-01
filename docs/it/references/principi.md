@@ -46,7 +46,7 @@ preventiva sta già tra la porta e il suo attaccante, abbastanza vicino da antic
 
 | # | Principio (forma breve) | Momento |
 |---|---|---|
-| 1 | Il portiere è l'uomo in più in costruzione: aspetta che la loro punta si impegni, poi gioca sul compagno libero | Attacco organizzato |
+| 1 | Il portiere è l'uomo in più in costruzione: aspetta che la loro punta esca in pressione, poi gioca sul compagno libero | Attacco organizzato |
 | 2 | Su ogni fascia uno largo e uno dentro | Attacco organizzato |
 | 3 | Tra le linee si controlla lo spazio intorno prima che arrivi la palla e si riceve con il corpo già orientato in avanti | Attacco organizzato |
 | 4 | Con il ricevitore marcato o girato verso la propria porta, si avanza con il terzo uomo | Attacco organizzato |

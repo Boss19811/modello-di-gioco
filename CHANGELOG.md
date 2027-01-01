@@ -6,6 +6,14 @@ version 1.6.8). Versions follow
 
 ## [Unreleased]
 
+## [2.0.7] - 2027-01-01
+
+### Changed
+- Wording for the opponent who goes to press the ball carrier: "come out and press" (before:
+  "commit"); in Italian «esce in pressione» (before: «si impegna»). Same term as in the book,
+  updated in English, in Italian, in example 04 and in the ChatGPT and Gemini packs. The principles
+  do not change.
+
 ## [2.0.6] - 2026-12-31
 
 ### Changed
